@@ -518,7 +518,7 @@ export const items: EventItem[] = [
   {
     slug: "vienna-halloween-run-2026",
     createdAt: "2026-09-08T22:51:25+04:00",
-    updatedAt: "2026-11-18T02:35:00+01:00",
+    updatedAt: "2026-12-06T15:15:00+01:00",
     site: "vien",
     image: "/covers/vienna-halloween-run-2026.jpg",
     imageAlt: "Eine helle Laufbahn, die in die Bildmitte führt, gesäumt von Bäumen mit rotem Herbstlaub",
@@ -585,6 +585,12 @@ export const items: EventItem[] = [
       },
     ],
     related: [
+      {
+        href: "/veranstaltungen/schallplatten-metalboerse-gasometer-wien-2027/",
+        eyebrow: "10. Jänner, Gasometer",
+        title: "Schallplatten- und Metalbörse 2027",
+        text: "Die erste Plattenbörse des Jahres: Vinyl, CDs und viel Hard'n'Heavy in der Raiffeisen Halle Gasometer, 10 bis 17 Uhr.",
+      },
       {
         href: "/veranstaltungen/raritaetenmarkt-wunderkammer-albert-hall-wien-2026/",
         eyebrow: "29. November, Josefstadt",
@@ -683,7 +689,7 @@ export const items: EventItem[] = [
   {
     slug: "kuerbisfest-am-himmel-2026",
     createdAt: "2026-09-08T22:51:25+04:00",
-    updatedAt: "2026-11-18T02:35:00+01:00",
+    updatedAt: "2026-12-06T15:15:00+01:00",
     site: "vien",
     image: "/covers/kuerbisfest-am-himmel-2026.jpg",
     imageAlt: "Ein breiter Haufen runder Papierscheiben in Rot, Grün, Ocker und Creme, in vielen verschiedenen Größen",
@@ -747,6 +753,12 @@ export const items: EventItem[] = [
       },
     ],
     related: [
+      {
+        href: "/veranstaltungen/schallplatten-metalboerse-gasometer-wien-2027/",
+        eyebrow: "10. Jänner, Gasometer",
+        title: "Schallplatten- und Metalbörse 2027",
+        text: "Die erste Plattenbörse des Jahres: Vinyl, CDs und viel Hard'n'Heavy in der Raiffeisen Halle Gasometer, 10 bis 17 Uhr.",
+      },
       {
         href: "/veranstaltungen/raritaetenmarkt-wunderkammer-albert-hall-wien-2026/",
         eyebrow: "29. November, Josefstadt",
@@ -3470,7 +3482,7 @@ export const items: EventItem[] = [
   {
     slug: "vinyl-cd-boerse-moses-records-wien-2026",
     createdAt: "2026-11-11T02:35:00+01:00",
-    updatedAt: "2026-11-17T15:18:00+00:00",
+    updatedAt: "2026-12-06T15:15:00+01:00",
     site: "vien",
     image: "/covers/vinyl-cd-boerse-moses-records-wien-2026.jpg",
     imageAlt: "Ein hoher Saal mit großen Sprossenfenstern, Reihen von Holzkisten voller Schallplatten, vorne Platten mit roten Etiketten auf Ständern und ein kleiner Christbaum",
@@ -3538,6 +3550,12 @@ export const items: EventItem[] = [
       },
     ],
     related: [
+      {
+        href: "/veranstaltungen/schallplatten-metalboerse-gasometer-wien-2027/",
+        eyebrow: "10. Jänner, Gasometer",
+        title: "Schallplatten- und Metalbörse 2027",
+        text: "Die erste Plattenbörse des Jahres: Vinyl, CDs und viel Hard'n'Heavy in der Raiffeisen Halle Gasometer, 10 bis 17 Uhr.",
+      },
       {
         href: "/veranstaltungen/modelleisenbahn-spielzeugboerse-liesing-wien-2026/",
         eyebrow: "6. Dezember, Liesing",
@@ -5381,5 +5399,93 @@ export const items: EventItem[] = [
     ],
     expertise:
       "Wer im Advent einen Markt sucht, der nach Feierabend nicht schon zusperrt, ist hier richtig: Bis 22 Uhr offen und öffentlich über den Praterstern erreichbar, eignet er sich gut für den Abend nach der Arbeit. Am besten kommt man Mittwoch bis Sonntag kurz vor 19 Uhr, dann ist die Livemusik dabei, ohne dass man etwas zahlt. Mit Kindern lohnt eher ein Wochenendnachmittag ab 11 Uhr, solange die Karusselle im Hellen fahren. Zu Silvester gilt: Kinderwägen und Rucksäcke bleiben ab 18 Uhr draußen — wer mit Familie feiern will, kommt früher oder wählt einen anderen Ort.",
+  },
+  {
+    slug: "schallplatten-metalboerse-gasometer-wien-2027",
+    createdAt: "2026-12-06T15:15:00+01:00",
+    updatedAt: "2026-12-06T15:15:00+01:00",
+    site: "vien",
+    image: "/covers/schallplatten-metalboerse-gasometer-wien-2027.jpg",
+    imageAlt: "Ein runder Saal mit gewölbten Ziegelwänden und Bogenfenstern, darin Holzkisten voller Schallplatten mit roten Etiketten, Stapel von Hüllen und ein schwarzer Lautsprecher",
+    imageKind: "generated",
+    imageWidth: 1024,
+    imageHeight: 1024,
+    title: "Schallplatten-, CD- und DVD-Börse + Metalbörse 2027 im Gasometer",
+    cardTitle: "Schallplatten- und Metalbörse im Gasometer",
+    titleSeo: "Schallplatten- & Metalbörse: Gasometer, Jänner 2027",
+    summary:
+      "Die Schallplatten-, CD- und DVD-Börse mit Metalbörse ist am Sonntag, 10. Jänner 2027, von 10 bis 17 Uhr in der Raiffeisen Halle Gasometer in Wien-Simmering: Vinyl, CDs und DVDs von zahlreichen Ständen, besonders viel Hard'n'Heavy. Karten gibt es nur an der Tageskasse.",
+    start: "2027-01-10",
+    startTime: "10:00",
+    endTime: "17:00",
+    utcOffset: "+01:00",
+    venue: "Raiffeisen Halle Gasometer, Guglgasse 8",
+    city: "Wien",
+    country: "Österreich",
+    organizer: "Planet Music & Media",
+    category: "Messe",
+    ticket: {
+      url: "https://planet.tt/events/schallplatten-cd-dvd-boerse-metalboerse/",
+      label: "Planet.tt: Schallplatten-, CD- & DVD-Börse + Metalbörse",
+      sells: false,
+    },
+    source: {
+      name: "Planet Music & Media — Schallplatten, CD & DVD-Börse + Metalbörse",
+      url: "https://planet.tt/events/schallplatten-cd-dvd-boerse-metalboerse/",
+      verifiedOn: "2026-12-06",
+    },
+    body: [
+      "Die erste Plattenbörse des Jahres findet in einer Konzerthalle statt: Die <strong>Schallplatten-, CD- und DVD-Börse mit Metalbörse</strong> ist am <strong>Sonntag, 10. Jänner 2027</strong>, von <strong>10 bis 17 Uhr</strong> in der <strong>Raiffeisen Halle Gasometer</strong>, Guglgasse 8, im 11. Bezirk. Veranstalter ist Planet Music & Media, die Firma, die in der Halle sonst Rock- und Metalkonzerte ausrichtet. Einen Vorverkauf gibt es nicht, Karten bekommt man an der <strong>Tageskasse</strong>; einen Eintrittspreis nennt der Veranstalter auf seiner Seite nicht.",
+      "## Was es zu kaufen gibt",
+      "Nach Angaben des Veranstalters ist die Börse eine Tradition zum Jahresbeginn, bei der man „die letzten Reste des Weihnachtsgelds“ in Platten investieren kann. Verkauft werden <strong>Schallplatten, CDs und DVDs</strong> an zahlreichen Ständen, gebrauchte Raritäten ebenso wie Neuerscheinungen, von Pop über Indie bis Metal. Der Schwerpunkt ist schon im Namen zu lesen: Für <strong>Hard'n'Heavy</strong> kündigt Planet.tt besonders viele Neuheiten und Klassiker an. Wie viele Stände es werden, hat der Veranstalter nicht veröffentlicht. Standreservierungen nimmt Planet.tt per E-Mail entgegen.",
+      "## Anreise",
+      "Die Halle liegt im Gasometer B in Simmering; der Veranstalter empfiehlt die Anreise mit öffentlichen Verkehrsmitteln, weil in Wien flächendeckend Kurzparkzone gilt, und verweist auf Parkgaragen in der Nähe. Alle Locations von Planet.tt sind nach eigenen Angaben barrierefrei erreichbar, eine Garderobe gibt es gegen Gebühr.",
+      "## Davor und danach",
+      "Wer im Dezember nicht genug Platten gefunden hat: Die <a href=\"/veranstaltungen/vinyl-cd-boerse-moses-records-wien-2026/\" title=\"Schallplattenbörse Wien: Längenfeldgasse, Dezember 2026\">Vinyl- und CD-Börse von Moses-Records</a> in der VHS Längenfeldgasse kommt 2027 im März wieder. Eine Woche nach der Börse im Gasometer, am 17. Jänner, sind antiquarische Bücher dran: der <a href=\"/veranstaltungen/buechersonntag-wohnung-loewenbach-wien-2027/\" title=\"Büchersonntag Wien 2027\">Büchersonntag</a>.",
+    ],
+    faq: [
+      {
+        q: "Wann ist die Schallplatten- und Metalbörse im Gasometer?",
+        a: "Am <strong>Sonntag, 10. Jänner 2027</strong>, von 10 bis 17 Uhr.",
+      },
+      {
+        q: "Wo findet die Börse statt?",
+        a: "In der Raiffeisen Halle Gasometer (Planet.tt Halle), Guglgasse 8, 1110 Wien.",
+      },
+      {
+        q: "Was kostet der Eintritt?",
+        a: "Karten gibt es nur an der Tageskasse, einen Vorverkauf gibt es nicht. Den Preis nennt der Veranstalter auf seiner Veranstaltungsseite nicht.",
+      },
+      {
+        q: "Was wird dort verkauft?",
+        a: "Schallplatten, CDs und DVDs, von Pop und Indie bis Metal, gebrauchte Stücke und Neuerscheinungen; besonders viel Hard'n'Heavy.",
+      },
+      {
+        q: "Kann ich dort selbst einen Stand haben?",
+        a: "Ja, Standreservierungen nimmt der Veranstalter Planet Music & Media per E-Mail entgegen; die Adresse steht auf der Veranstaltungsseite von Planet.tt.",
+      },
+    ],
+    related: [
+      {
+        href: "/veranstaltungen/vinyl-cd-boerse-moses-records-wien-2026/",
+        eyebrow: "Längenfeldgasse",
+        title: "Vinyl- und CD-Börse Wien (Moses-Records)",
+        text: "Die andere große Plattenbörse der Stadt: rund 100 Aussteller in der VHS Längenfeldgasse, 2027 wieder ab März.",
+      },
+      {
+        href: "/veranstaltungen/buechersonntag-wohnung-loewenbach-wien-2027/",
+        eyebrow: "17. Jänner, Innere Stadt",
+        title: "Büchersonntag Wien 2027",
+        text: "Eine Woche später: antiquarische Bücher, Ansichtskarten und Vintage-Fotos auf einer Antiquariatsbörse.",
+      },
+      {
+        href: "/veranstaltungen/kuerbisfest-am-himmel-2026/",
+        eyebrow: "Cobenzl",
+        title: "Kürbisfest am Himmel 2026",
+        text: "Der Herbst davor: über 200 Kürbissorten am Cobenzl, Eintritt frei.",
+      },
+    ],
+    expertise:
+      "Bei Plattenbörsen gilt: Wer um 10 Uhr da ist, sieht die frisch befüllten Kisten, wer am Nachmittag kommt, hat bessere Chancen beim Handeln. Im Jänner lohnt eine Tasche mit festem Boden doppelt, denn zehn LPs wiegen gut zwei Kilo und draußen ist es nass. Bargeld schadet nicht, Kartenzahlung ist an Börsenständen keine Selbstverständlichkeit. Und wer eine bestimmte Metal-Pressung sucht, prüft Labelvariante und Matrixnummer, nicht nur das Cover: Bei Neuauflagen und Reissues sieht die Hülle oft gleich aus.",
   },
 ];
