@@ -226,6 +226,12 @@ export interface Section {
       cards: the day, each stage, each set time first (Igloofest Montréal's
       twelve, copy.ts). Every other section is prose. */
   kind?: "prose" | "table" | "row" | "cards" | "nights";
+  /** A wide table: printed in a sideways scroller with its row heads and
+      head row pinned, instead of the narrow stack (theme.css,
+      .table-scroll); the caption prints above the scroller as a
+      paragraph. Only on a section of kind "table", with one table
+      (copy.ts). Groove Cruise's 34-row stateroom grid. */
+  scroll?: true;
   /** In a section of kind "cards", each card's lead says whom the card is
       for (Igloofest's "Coming from abroad": "British citizens.", "US
       citizens."), so its link's hidden name reads "GOV.UK: Canada entry

@@ -12,7 +12,9 @@
 //      the hero eyebrow landed on a lit sign and the two sets of white
 //      letters read as one word;
 //   2. a key/value table that scrolls sideways on a phone, carrying its
-//      label column out of view and orphaning every value;
+//      label column out of view and orphaning every value — unless every
+//      row head is pinned (`position: sticky` with a non-auto inline
+//      inset), which keeps the labels in view;
 //   3. a heading squeezed into a narrow column by whatever sits beside it,
 //      breaking onto five lines;
 //   4. text clipped by a box it doesn't fit (line-clamp excepted — that one
@@ -84,8 +86,16 @@ async function domFindings(page, width) {
       if (cs.display === "none" || cs.visibility === "hidden") continue;
       const scrolls = el.scrollWidth > el.clientWidth + 2 && /auto|scroll/.test(cs.overflowX);
 
-      // A label column scrolled out of view takes the meaning with it.
-      if (scrolls && el.querySelector('th[scope="row"]'))
+      // A label column scrolled out of view takes the meaning with it. A
+      // row head pinned to the scroller's start edge (fest's wide price
+      // table) never scrolls away: sticky alone is not enough, since a
+      // sticky cell with an auto inset scrolls like any other.
+      const pinned = (th) => {
+        const c = getComputedStyle(th);
+        return c.position === "sticky" && (cs.direction === "rtl" ? c.right : c.left) !== "auto";
+      };
+      const heads = scrolls ? [...el.querySelectorAll('th[scope="row"]')] : [];
+      if (heads.length && !heads.every(pinned))
         say("key/value table scrolls sideways", el, `${el.scrollWidth}px of content in ${el.clientWidth}px — the label column scrolls away`);
 
       // Clipped text. A line clamp is a decision; this is an accident.

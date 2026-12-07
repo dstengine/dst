@@ -16,8 +16,9 @@ import * as edcMexico from "./edc-mexico";
 import * as tomorrowlandWinter from "./tomorrowland-winter";
 import * as beyondWonderland from "./beyond-wonderland";
 import * as nameless from "./nameless";
+import * as grooveCruise from "./groove-cruise";
 
-const files = [beyondTheValley, fieldDay, creamfieldsChile, primaveraSoundSaoPaulo, wonderfruit, zamnaTulum, igloofest, untoldDubai, lollapaloozaIndia, edcMexico, tomorrowlandWinter, beyondWonderland, nameless];
+const files = [beyondTheValley, fieldDay, creamfieldsChile, primaveraSoundSaoPaulo, wonderfruit, zamnaTulum, igloofest, untoldDubai, lollapaloozaIndia, edcMexico, tomorrowlandWinter, beyondWonderland, nameless, grooveCruise];
 const raw: Guide[] = files.flatMap((f) => f.guides);
 
 // Each hop learns the language its `title` is written in: the first guide,

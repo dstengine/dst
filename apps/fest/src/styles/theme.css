@@ -593,6 +593,90 @@ h2 { overflow-wrap: break-word; }
   }
 }
 
+/* A wide table (copy.ts, Section.scroll): Groove Cruise's 34 staterooms by
+   six columns, which the stack above turns into 34 blocks of seven lines
+   (7,100px at 320px) and which pushes the page sideways from 449px to
+   about 580px, where the table needs 551px. It keeps its rows at every
+   width instead, in a scroller of its own: the stateroom column pinned at
+   the left while the cells scroll under it, the head row pinned at the
+   top, so a fare at row 30 still says whether it is six guests or a
+   monthly plan (the fest director's gate-3 note 1, the CTO's round-2
+   condition 1, measured at 320 to 1280px on 7 December 2026). Three
+   quarters of the screen tall at every width, so the head row stays in
+   view on a laptop too; the page takes the scroll back at either end.
+   The pinned cells take the page ground (--bg), so the cells pass under
+   them in either scheme. The rules that undo the stack are scoped to the
+   scroller (.table-scroll .price-table, one class more than the stack's),
+   so they win by specificity, not by their place in the file, and the
+   stack's own rules are left as they were. */
+.table-caption {
+  font-size: var(--step-0);
+  font-weight: 600;
+  color: var(--ink);
+  margin: var(--space-2) 0 var(--space-1);
+}
+.table-scroll {
+  overflow: auto;
+  max-width: 100%;
+  max-height: 75svh;
+  margin: 0 0 var(--space-3);
+}
+.table-scroll:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
+}
+.table-scroll .price-table {
+  display: table;
+  width: max-content;
+  min-width: 100%;
+  max-width: none;
+  margin: 0;
+}
+.table-scroll .price-table thead {
+  display: table-header-group;
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip-path: none;
+  white-space: normal;
+}
+.table-scroll .price-table tbody { display: table-row-group; }
+.table-scroll .price-table tr,
+.table-scroll .price-table tbody tr {
+  display: table-row;
+  padding: 0;
+  border-top: 0;
+}
+.table-scroll .price-table th,
+.table-scroll .price-table td {
+  display: table-cell;
+  margin: 0;
+  padding: 0.4rem 0.75rem 0.4rem 0;
+  border-top: 1px solid var(--border);
+}
+.table-scroll .price-table thead th { border-top: 0; }
+.table-scroll .price-table td { white-space: nowrap; }
+.table-scroll .price-table td::before { content: none; }
+.table-scroll .price-table tbody th,
+.table-scroll .price-table thead th { background: var(--bg); }
+.table-scroll .price-table tbody th {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  width: 9rem;
+  min-width: 9rem;
+}
+.table-scroll .price-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+.table-scroll .price-table thead th:first-child {
+  left: 0;
+  z-index: 3;
+}
+
 /* Links out under the paragraph that cites them, one to a line (Field
    Day): named for what they are, since ul.lines is the lineup's ruled
    rows. On a phone each is a thumb's target, and the gap between rows

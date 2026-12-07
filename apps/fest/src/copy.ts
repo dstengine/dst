@@ -1112,7 +1112,7 @@ type Part = { html: string; md: string };
 type Block =
   | { kind: "p" | "quote" | "h3"; parts: Part[] }
   | { kind: "list" | "ol" | "lines" | "links" | "cards" | "dot-row" | "guide-cards" | "nights"; parts: Part[] }
-  | { kind: "table"; rows: string[]; caption?: Part };
+  | { kind: "table"; rows: string[]; caption?: Part; scroll?: string };
 
 /** A line that is one link and nothing else but its tags: a hop the copy
     names by its label after the paragraph that cites it. */
@@ -1208,6 +1208,11 @@ function parse(text: string, ctx: Ctx, kind: Section["kind"] = "prose"): Block[]
   const table = kind === "table";
   // The section this text is the body of, for what it says of its cards.
   const forWhom = kind === "cards" && !!ctx.page?.sections.find((s) => s.body === text)?.cardsFor;
+  // A wide table (Section.scroll) prints in a sideways scroller, captioned
+  // by the paragraph above it, whose id comes from the section's (tableHtml).
+  const wide = ctx.page?.sections.find((s) => s.body === text && s.scroll);
+  if (wide && kind !== "table") throw new Error(`${ctx.where}: the section #${wide.id} scrolls, and only a section of kind "table" can`);
+  const scroll = wide?.id;
   const blocks: Block[] = [];
   for (const para of splitSpans(text).split(/\n{2,}/)) {
     const lines = para.split("\n");
@@ -1232,7 +1237,7 @@ function parse(text: string, ctx: Ctx, kind: Section["kind"] = "prose"): Block[]
       // The line before it, a paragraph of one line, names it.
       const before = blocks.at(-1);
       const caption = before?.kind === "p" ? (blocks.pop(), before.parts[0]) : undefined;
-      blocks.push({ kind: "table", rows, caption });
+      blocks.push({ kind: "table", rows, caption, ...(scroll && { scroll }) });
     } else if (kind === "row" && lines.length === 1 && live(para).includes(" · ")) {
       // A tag closing the paragraph stays with the last item, where marks()
       // checks it and leaves it out.
@@ -1259,6 +1264,8 @@ function parse(text: string, ctx: Ctx, kind: Section["kind"] = "prose"): Block[]
   // The guard's other half (nights, above): nights written as prose, with
   // no list, would ship no cards and no error.
   if (kind === "nights" && !blocks.some((b) => b.kind === "nights")) throw new Error(`${ctx.where}: a nights section with no night list`);
+  // One table to a scrolling section: its caption's id is the section's.
+  if (scroll && blocks.filter((b) => b.kind === "table").length > 1) throw new Error(`${ctx.where}: the section #${scroll} scrolls and holds more than one table`);
   return blocks;
 }
 
@@ -1282,8 +1289,14 @@ const STRUCK_WORD: Record<string, string> = { es: "tachado", en: "crossed out" }
     parts as blocks, and a block loses the table's meaning for a screen
     reader. A struck price keeps its strike and its word: the line through
     the figure for the eye, "(tachado)" or "(crossed out)" for everyone,
-    both in the muted ink and kept on one line. */
-function tableHtml(rows: string[], caption: Part | undefined, ctx: Ctx): string {
+    both in the muted ink and kept on one line.
+    A wide table (`scroll`, the id of its section: Groove Cruise's 34
+    staterooms by six columns) keeps its rows at every width, in a
+    scroller that pins its row heads and head row (theme.css,
+    .table-scroll). Its caption prints as a paragraph above the scroller,
+    which a caption inside it would scroll away with the cells, and labels
+    both the scroller and the table. */
+function tableHtml(rows: string[], caption: Part | undefined, ctx: Ctx, scroll?: string): string {
   const [head, ...body] = rows.filter((r) => !isRule(r));
   const heads = cells(head);
   const cell = (text: string) => {
@@ -1299,6 +1312,18 @@ function tableHtml(rows: string[], caption: Part | undefined, ctx: Ctx): string 
     const tds = rest.map((c, i) => `<td role="cell" data-label="${attr(heads[i + 1])}"${STRUCK.test(c) ? ' class="struck"' : ""}>${cell(c)}</td>`);
     return `<tr role="row"><th scope="row" role="rowheader">${cell(first)}</th>${tds.join("")}</tr>`;
   };
+  if (scroll) {
+    if (!caption) throw new Error(`${ctx.where}: the wide table in #${scroll} has no caption to name it`);
+    const id = `${scroll}-caption`;
+    return [
+      `<p class="table-caption" id="${id}">${caption.html}</p>`,
+      `<div class="table-scroll" role="region" tabindex="0" aria-labelledby="${id}">`,
+      `<table class="price-table price-table-wide" role="table" aria-labelledby="${id}">`,
+      `<thead role="rowgroup"><tr role="row">${heads.map((h) => `<th scope="col" role="columnheader">${cell(h)}</th>`).join("")}</tr></thead>`,
+      `<tbody role="rowgroup">${body.map(tr).join("")}</tbody>`,
+      `</table></div>`,
+    ].join("");
+  }
   return [
     `<table class="price-table" role="table">`,
     caption ? `<caption>${caption.html}</caption>` : "",
@@ -1311,7 +1336,7 @@ function tableHtml(rows: string[], caption: Part | undefined, ctx: Ctx): string 
 export function blocks(text: string, ctx: Ctx, kind: Section["kind"] = "prose"): string {
   return parse(text, ctx, kind)
     .map((b) => {
-      if (b.kind === "table") return tableHtml(b.rows, b.caption, ctx);
+      if (b.kind === "table") return tableHtml(b.rows, b.caption, ctx, b.scroll);
       if (b.kind === "h3") return `<h3>${b.parts[0].html}</h3>`;
       if (b.kind === "p") return `<p>${b.parts[0].html}</p>`;
       if (b.kind === "quote") return `<blockquote><p>${b.parts[0].html}</p></blockquote>`;

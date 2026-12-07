@@ -233,16 +233,30 @@ describe("the copy and its sheet", () => {
   // can tell from a count; in a section of kind "table", any grouped
   // figure or sign left once every span is gone is a price that would
   // outlive its reading (the CTO, gate 3 of that guide).
+  // A wide table (scroll) is a section of kind "table" too, so the guard
+  // reads Groove Cruise's 34-row grid with no case of its own; the fixture
+  // below proves it sees a scrolling table (the CTO, gate 3 of that guide).
+  const looseFigures = (guide, page, s) => {
+    const where = `${page.slug} sections.${s.id}`;
+    const hit = copy.applySpans(s.body, guide, END_OF_TIME, where).match(/\d{1,3}(?:,\d{3})+|\$\d/g);
+    return hit ? `${where}: ${hit.join(", ")}` : undefined;
+  };
   test("every figure in a price table sits in an expiry span", () => {
     const loose = [];
     for (const guide of guides)
       for (const page of guide.pages)
         for (const s of page.sections.filter((x) => x.kind === "table")) {
-          const where = `${page.slug} sections.${s.id}`;
-          const hit = copy.applySpans(s.body, guide, END_OF_TIME, where).match(/\d{1,3}(?:,\d{3})+|\$\d/g);
-          if (hit) loose.push(`${where}: ${hit.join(", ")}`);
+          const hit = looseFigures(guide, page, s);
+          if (hit) loose.push(hit);
         }
     assert.deepEqual(loose, [], "wrap the row, the caption or the table in {{until prices}}…{{/until}}");
+  });
+  test("the price-table guard reads a wide table: an unspanned cell in a scroll table is found", () => {
+    const guide = guides.find((g) => g.event === "groove-cruise");
+    const page = guide.pages.find((p) => p.kind === "pricing");
+    const fixture = { id: "fixture", heading: "Fixture", kind: "table", scroll: true, body: "| Stateroom | 4 |\n|---|---|\n| Interior 4V | $1,049 |" };
+    assert.match(looseFigures(guide, page, fixture) ?? "", /\$1/);
+    assert.equal(looseFigures(guide, page, page.sections.find((x) => x.id === "grid")), undefined);
   });
 
   // Clock-driven by design: from the day `expires` names, the build drops
@@ -1126,9 +1140,12 @@ describe("the built pages", { skip: built ? false : "apps/fest/dist is missing: 
   // October 2026). These are the pages that carry it: one more is a title
   // edit that changed a page's h1 size, and must be seen. Lollapalooza
   // India's five h1s open on "Lollapalooza", twelve letters, from the day
-  // the guide was built (9 November 2026). No h2 carries it yet: the h2s'
-  // hyphenation moves eight pages and is a card of its own.
-  test("exactly twelve h1s carry long-run, each with its own run, and no h2 does", () => {
+  // the guide was built (9 November 2026). Groove Cruise's itinerary h1
+  // holds "2028 itinerary" by a no-break space, a run of 14, which broke
+  // "2028 | itinerary" from 300 to 340 px and at 1280 (the line-break
+  // sweep, 7 December 2026). No h2 carries it yet: the h2s' hyphenation
+  // moves eight pages and is a card of its own.
+  test("exactly thirteen h1s carry long-run, each with its own run, and no h2 does", () => {
     const raw = (s) => s.replace(/<[^>]+>/g, "").replace(/&nbsp;/g, "\u00a0").replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
     const h1s = {}, h2s = [], missed = [];
     for (const [p, h] of content) {
@@ -1142,6 +1159,7 @@ describe("the built pages", { skip: built ? false : "apps/fest/dist is missing: 
       for (const m of h.matchAll(/<h2\b([^>]*)>/g)) if (/\blong-run\b/.test(m[1])) h2s.push(p);
     }
     assert.deepEqual(h1s, {
+      "/groove-cruise/itinerary/": 14,
       "/igloofest/programmation/": 13,
       "/lollapalooza-india/": 12,
       "/lollapalooza-india/faq/": 12,
@@ -1536,7 +1554,11 @@ describe("the built pages", { skip: built ? false : "apps/fest/dist is missing: 
         const tables = live.split(/\n{2,}/).filter((b) => b.split("\n").every((l) => /^\|.*\|$/.test(l.trim())) && b.trim()).length;
         const word = WORD[guide.lang.split("-")[0]];
         const cellsStruck = word ? live.split(` ${word} |`).length - 1 : 0;
-        const builtTables = got.split('<table class="price-table"').length - 1;
+        // A wide table's class list is "price-table price-table-wide".
+        const builtTables = (got.match(/<table class="price-table[" ]/g) ?? []).length;
+        const wide = page.sections.filter((x) => x.kind === "table" && x.scroll).map((x) => copy.applySpans(x.body, guide, day, page.slug)).join("\n\n")
+          .split(/\n{2,}/).filter((b) => b.split("\n").every((l) => /^\|.*\|$/.test(l.trim())) && b.trim()).length;
+        if ((got.match(/price-table-wide/g) ?? []).length !== wide) bad.push(`${p}: ${(got.match(/price-table-wide/g) ?? []).length} wide tables built, the copy's ${wide}`);
         const builtStruck = got.split('class="struck"').length - 1;
         if (builtTables !== tables || builtStruck !== cellsStruck) bad.push(`${p}: ${builtTables} tables and ${builtStruck} struck cells built, the copy's ${tables} and ${cellsStruck}`);
       }
@@ -2827,6 +2849,165 @@ describe("scripts", () => {
   // (copy.ts) split words as a space does (the CTO's gate-3 bound (c)).
   test("text-dupes reads a French no-break space as a space", () => {
     assert.deepEqual(wordsOf(`Mis à jour le 22${NB}octobre, 19${NB}h${NB}30${NB}: «${NB}S'habiller${NB}», 18${NB}000`, "fr-ca"), ["mis", "à", "jour", "le", "22", "octobre", "19", "h", "30", "s", "habiller", "18", "000"]);
+  });
+});
+
+// Groove Cruise (card 2026-12-06-groove-cruise-en): one guide of three
+// pages for a festival at sea. The pricing page's 34-row grid is the one
+// wide table (Section.scroll), and three spans move marks around approved
+// words so that nothing reads false once the prices come off on 17 January
+// 2027 (gate 3: the fest director's notes 5 and 6, the SEO lead's note 3).
+const gcEvent = events.find((e) => e.slug === "groove-cruise");
+const gcGuide = guides.find((g) => g.event === "groove-cruise");
+
+describe("Groove Cruise's data", () => {
+  const page = (kind) => gcGuide.pages.find((p) => p.kind === kind);
+  const TODAY = "2026-12-07";
+  const OFF = gcGuide.expires.prices;
+  const ctx = (pg, today) => ({ event: gcEvent, guide: gcGuide, page: pg, today, where: `/${pg.slug}/` });
+  const section = (kind, id) => page(kind).sections.find((s) => s.id === id);
+  const both = (kind, id, today) => {
+    const s = section(kind, id);
+    return { html: copy.blocks(s.body, ctx(page(kind), today), s.kind), md: copy.blocksMd(s.body, ctx(page(kind), today), s.kind) };
+  };
+  const text = (h) => h.replace(/<[^>]+>/g, "");
+  const tidy = (label, o) => {
+    for (const [k, v] of Object.entries(o)) {
+      assert.ok(!/ {2}/.test(text(v)), `${label} ${k}: a double space`);
+      assert.ok(!/ [.,]/.test(text(v)), `${label} ${k}: a space before a stop`);
+    }
+  };
+
+  test("prices come off on the reading of 6 December 2026 and 42 days", () => {
+    assert.equal(OFF, "2027-01-17");
+  });
+
+  test("main, booking: the full grid leaves the pointer, the link to the pricing page stays", () => {
+    const now = both("main", "booking", TODAY);
+    assert.ok(text(now.html).includes("The full grid, the plans and what the fare covers are on"));
+    assert.equal(now.html.split('<a href="/groove-cruise/pricing/"').length - 1, 1);
+    const off = both("main", "booking", OFF);
+    assert.ok(text(off.html).includes("The plans and what the fare covers are on the pricing page."));
+    assert.ok(!text(off.html).includes("full grid"));
+    assert.equal(off.html.split('<a href="/groove-cruise/pricing/"').length - 1, 1);
+    assert.ok(off.md.includes("The plans and what the fare covers are on the [pricing page]") || off.md.includes("The plans and what the fare covers are on [the pricing page]"), off.md.slice(-300));
+    tidy("now", now); tidy("off", off);
+  });
+
+  test("itinerary, ship: the fares sentence and its link leave with the prices, and nothing throws", () => {
+    const now = both("itinerary", "ship", TODAY);
+    assert.ok(text(now.html).includes("Their fares are on the pricing page."));
+    assert.ok(now.html.includes('href="/groove-cruise/pricing/"'));
+    assert.ok(now.md.includes("Their fares are on"));
+    const off = both("itinerary", "ship", OFF);
+    assert.ok(!off.html.includes('href="/groove-cruise/pricing/"'));
+    assert.ok(!off.html.includes("Their fares"));
+    assert.ok(off.html.includes("Boardwalk view balconies.</p>"));
+    assert.ok(/Boardwalk view balconies\.$/m.test(off.md), "the .md paragraph ends at balconies.");
+    tidy("now", now); tidy("off", off);
+  });
+
+  test("pricing, sharing: the teaser goes with the figure behind it", () => {
+    const now = both("pricing", "occupancy", TODAY);
+    assert.ok(text(now.html).includes("A view can cost less than you'd think."));
+    const off = both("pricing", "occupancy", OFF);
+    assert.ok(!text(off.html).includes("A view can cost less"));
+    assert.ok(/<p>The category names say/.test(off.html), "the paragraph opens on the category names");
+    tidy("now", now); tidy("off", off);
+  });
+
+  test("the grid is one wide table today and gone on the take-down day, its jump with it", () => {
+    const now = both("pricing", "grid", TODAY);
+    assert.equal(now.html.split('<div class="table-scroll"').length - 1, 1);
+    assert.equal(now.html.split('role="rowheader"').length - 1, 34);
+    assert.ok(now.html.startsWith('<p class="table-caption" id="grid-caption">'));
+    assert.ok(!now.html.includes("<caption>"));
+    assert.equal(both("pricing", "grid", OFF).html, "");
+    const chip = page("pricing").jumps.find((j) => j.id === "grid");
+    assert.equal(copy.applySpans(chip.label, gcGuide, OFF, "jump").trim(), "");
+  });
+
+  test("a scroll section that is not a table, or holds two tables, stops the build", () => {
+    const pg = page("pricing");
+    const prose = { id: "x", heading: "X", scroll: true, body: "Words." };
+    assert.throws(() => copy.blocks(prose.body, ctx({ ...pg, sections: [prose] }, TODAY), "prose"), /only a section of kind "table"/);
+    const two = { id: "y", heading: "Y", kind: "table", scroll: true, body: "One\n\n| A | B |\n|---|---|\n| a | b |\n\nTwo\n\n| A | B |\n|---|---|\n| c | d |" };
+    assert.throws(() => copy.blocks(two.body, ctx({ ...pg, sections: [two] }, TODAY), "table"), /more than one table/);
+  });
+
+  test("the MusicEvent: -05:00, PortMiami with geo, Whet Travel, one Offer at $849 until the take-down", () => {
+    const main = rules.mainPage(gcGuide);
+    const now = rules.musicEvent(gcEvent, gcGuide, main, TODAY);
+    assert.equal(now.startDate, "2028-01-20T16:30:00-05:00");
+    assert.equal(now.endDate, "2028-01-24T07:00:00-05:00");
+    assert.equal(now.location.name, "PortMiami");
+    assert.deepEqual([now.location.geo.latitude, now.location.geo.longitude], [25.7786, -80.178]);
+    assert.equal(now.organizer.name, "Whet Travel");
+    assert.ok(!("url" in now.organizer));
+    assert.ok(!("performer" in now));
+    assert.equal(now.offers.length, 1);
+    const [o] = now.offers;
+    assert.equal(o["@type"], "Offer");
+    assert.equal(o.price, 849);
+    assert.equal(o.priceCurrency, "USD");
+    assert.equal(o.validFrom, "2026-12-15T15:00:00-05:00");
+    assert.ok(!("availability" in o) && !("priceValidUntil" in o));
+    assert.ok(!JSON.stringify(now).includes("AggregateOffer"));
+    const off = rules.musicEvent(gcEvent, gcGuide, main, OFF);
+    assert.equal(off.offers.length, 1);
+    assert.ok(!("price" in off.offers[0]));
+    assert.equal(rules.musicEvent(gcEvent, gcGuide, main, "2028-01-25").offers, undefined);
+  });
+
+  test("the FAQ answers with prices lose their dollars on the take-down day, in the page and the markup alike", () => {
+    const rows = [["main", 3], ["pricing", 0], ["pricing", 1]];
+    for (const [kind, i] of rows) {
+      const pg = page(kind);
+      const a = pg.faq[i].a;
+      assert.ok(copy.inlineText(a, ctx(pg, TODAY)).includes("$"), `${kind} faq ${i} today`);
+      const off = copy.inlineText(a, ctx(pg, OFF));
+      assert.ok(!off.includes("$"), `${kind} faq ${i} at ${OFF}`);
+      assert.ok(off.trim().length > 40, `${kind} faq ${i} keeps an answer`);
+    }
+  });
+
+  test("every hop leads to the organiser, the port or a map, and the maps hop searches the address its title gives", () => {
+    for (const [k, t] of Object.entries(gcEvent.go)) assert.ok(["organiser", "venue", "maps"].includes(t.kind), k);
+    assert.equal(Object.keys(gcEvent.go).length, 13);
+    assert.equal(decodeURIComponent(new URL(gcEvent.go.maps.url).searchParams.get("query")), gcEvent.go.maps.title);
+  });
+});
+
+describe("Groove Cruise's built pages", { skip: built ? false : "apps/fest/dist is missing: npm run build:fest first" }, () => {
+  const html = built ? pages() : new Map();
+  const mine = [...html].filter(([p]) => p.startsWith("/groove-cruise/"));
+  const day = rules.today();
+  const prices = day < gcGuide.expires.prices;
+  const jsonLd = (h) => [...h.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  const events_ = (h) => jsonLd(h).filter((b) => /Event$/.test(b["@type"] ?? ""));
+
+  test("three pages, one MusicEvent, on the main page", () => {
+    assert.deepEqual(mine.map(([p]) => p).sort(), ["/groove-cruise/", "/groove-cruise/itinerary/", "/groove-cruise/pricing/"]);
+    for (const [p, h] of mine) assert.equal(events_(h).length, p === "/groove-cruise/" ? 1 : 0, p);
+  });
+
+  test("the one wide table on the site is the pricing page's, while its prices hold, labelled by the caption above it", () => {
+    const wide = [...html].filter(([, h]) => h.includes('<div class="table-scroll"')).map(([p]) => p);
+    assert.deepEqual(wide, prices ? ["/groove-cruise/pricing/"] : []);
+    if (!prices) return;
+    const h = html.get("/groove-cruise/pricing/");
+    assert.ok(h.includes('<p class="table-caption" id="grid-caption">'));
+    assert.ok(h.includes('<div class="table-scroll" role="region" tabindex="0" aria-labelledby="grid-caption">'));
+    assert.ok(h.includes('<table class="price-table price-table-wide" role="table" aria-labelledby="grid-caption">'));
+    assert.equal(h.split('role="rowheader"').length - 1, 34);
+  });
+
+  test("no tag, mark or arrow left on a Groove Cruise page", () => {
+    for (const [p, h] of mine) {
+      const body = /<body\b[^>]*>([\s\S]*)<\/body>/.exec(h)[1].replace(/<script\b[\s\S]*?<\/script>/g, " ").replace(/<[^>]+>/g, " ");
+      const m = /\[[a-z_]+(?:\.[\w-]+)+\]|\{\{|\}\}|→ \//.exec(body);
+      assert.equal(m, null, `${p}: ${m?.[0]}`);
+    }
   });
 });
 
