@@ -518,7 +518,7 @@ export const items: EventItem[] = [
   {
     slug: "vienna-halloween-run-2026",
     createdAt: "2026-09-08T22:51:25+04:00",
-    updatedAt: "2026-12-06T15:15:00+01:00",
+    updatedAt: "2026-12-07T02:35:00+01:00",
     site: "vien",
     image: "/covers/vienna-halloween-run-2026.jpg",
     imageAlt: "Eine helle Laufbahn, die in die Bildmitte führt, gesäumt von Bäumen mit rotem Herbstlaub",
@@ -585,6 +585,12 @@ export const items: EventItem[] = [
       },
     ],
     related: [
+      {
+        href: "/veranstaltungen/internationales-sammlertreffen-meteor-wien-2027/",
+        eyebrow: "24. Jänner, VHS Meidling",
+        title: "Internationales Sammlertreffen 2027 (Meteor)",
+        text: "Ansichtskarten, Briefmarken, Telefonwertkarten und Münzen im Festsaal der VHS Meidling, 8:30 bis 13:30 Uhr.",
+      },
       {
         href: "/veranstaltungen/schallplatten-metalboerse-gasometer-wien-2027/",
         eyebrow: "10. Jänner, Gasometer",
@@ -689,7 +695,7 @@ export const items: EventItem[] = [
   {
     slug: "kuerbisfest-am-himmel-2026",
     createdAt: "2026-09-08T22:51:25+04:00",
-    updatedAt: "2026-12-06T15:15:00+01:00",
+    updatedAt: "2026-12-07T02:35:00+01:00",
     site: "vien",
     image: "/covers/kuerbisfest-am-himmel-2026.jpg",
     imageAlt: "Ein breiter Haufen runder Papierscheiben in Rot, Grün, Ocker und Creme, in vielen verschiedenen Größen",
@@ -753,6 +759,12 @@ export const items: EventItem[] = [
       },
     ],
     related: [
+      {
+        href: "/veranstaltungen/internationales-sammlertreffen-meteor-wien-2027/",
+        eyebrow: "24. Jänner, VHS Meidling",
+        title: "Internationales Sammlertreffen 2027 (Meteor)",
+        text: "Ansichtskarten, Briefmarken, Telefonwertkarten und Münzen im Festsaal der VHS Meidling, 8:30 bis 13:30 Uhr.",
+      },
       {
         href: "/veranstaltungen/schallplatten-metalboerse-gasometer-wien-2027/",
         eyebrow: "10. Jänner, Gasometer",
@@ -3482,7 +3494,7 @@ export const items: EventItem[] = [
   {
     slug: "vinyl-cd-boerse-moses-records-wien-2026",
     createdAt: "2026-11-11T02:35:00+01:00",
-    updatedAt: "2026-12-06T15:15:00+01:00",
+    updatedAt: "2026-12-07T02:35:00+01:00",
     site: "vien",
     image: "/covers/vinyl-cd-boerse-moses-records-wien-2026.jpg",
     imageAlt: "Ein hoher Saal mit großen Sprossenfenstern, Reihen von Holzkisten voller Schallplatten, vorne Platten mit roten Etiketten auf Ständern und ein kleiner Christbaum",
@@ -3550,6 +3562,12 @@ export const items: EventItem[] = [
       },
     ],
     related: [
+      {
+        href: "/veranstaltungen/internationales-sammlertreffen-meteor-wien-2027/",
+        eyebrow: "24. Jänner, VHS Meidling",
+        title: "Internationales Sammlertreffen 2027 (Meteor)",
+        text: "Ansichtskarten, Briefmarken, Telefonwertkarten und Münzen im Festsaal der VHS Meidling, 8:30 bis 13:30 Uhr.",
+      },
       {
         href: "/veranstaltungen/schallplatten-metalboerse-gasometer-wien-2027/",
         eyebrow: "10. Jänner, Gasometer",
@@ -5487,5 +5505,105 @@ export const items: EventItem[] = [
     ],
     expertise:
       "Bei Plattenbörsen gilt: Wer um 10 Uhr da ist, sieht die frisch befüllten Kisten, wer am Nachmittag kommt, hat bessere Chancen beim Handeln. Im Jänner lohnt eine Tasche mit festem Boden doppelt, denn zehn LPs wiegen gut zwei Kilo und draußen ist es nass. Bargeld schadet nicht, Kartenzahlung ist an Börsenständen keine Selbstverständlichkeit. Und wer eine bestimmte Metal-Pressung sucht, prüft Labelvariante und Matrixnummer, nicht nur das Cover: Bei Neuauflagen und Reissues sieht die Hülle oft gleich aus.",
+  },
+  {
+    slug: "internationales-sammlertreffen-meteor-wien-2027",
+    createdAt: "2026-12-07T02:35:00+01:00",
+    updatedAt: "2026-12-07T02:35:00+01:00",
+    site: "vien",
+    title: "Internationales Sammlertreffen des Meteor 2027: Briefmarken, Ansichtskarten und Münzen in der VHS Meidling",
+    cardTitle: "Internationales Sammlertreffen (Sammlerverein Meteor)",
+    titleSeo: "Meteor-Sammlertreffen Wien: VHS Meidling, Jänner 2027",
+    summary:
+      "Das Internationale Sammlertreffen des Sammlervereins Meteor ist am Sonntag, 24. Jänner 2027, von 8:30 bis 13:30 Uhr im Festsaal der VHS Meidling in Wien, Längenfeldgasse 13–15: Ansichtskarten, Briefmarken, Telefonwertkarten, Vignetten und Münzen, dazu von 9 bis 11 Uhr eine Philatelietags-Marke der Post.",
+    start: "2027-01-24",
+    startTime: "08:30",
+    endTime: "13:30",
+    utcOffset: "+01:00",
+    venue: "VHS Meidling, Festsaal, Längenfeldgasse 13–15",
+    city: "Wien",
+    country: "Österreich",
+    organizer: "Sammlerverein Meteor",
+    category: "Messe",
+    // Der Verband Österreichischer Philatelistenvereine (VÖPh) führt denselben
+    // Termin in seinem Kalender (voeph.at, Alle Termine, 24.01.2027) mit den
+    // Sammelgebieten AK, BM, PM, TWK, Vignetten, Heimatbelege, Münzen.
+    source: {
+      name: "Sammlerverein Meteor — Startseite mit den Sammlertreffen 2027",
+      url: "http://www.meteor-sammlerverein.at/meteor/",
+      verifiedOn: "2026-12-07",
+    },
+    body: [
+      "Das erste große Tauschtreffen des Jahres für Ansichtskarten- und Briefmarkensammler in Wien: Das <strong>Internationale Sammlertreffen</strong> des <strong>Sammlervereins Meteor</strong> ist am <strong>Sonntag, 24. Jänner 2027</strong>, von <strong>8:30 bis 13:30 Uhr</strong> im <strong>Festsaal der VHS Meidling</strong>, Längenfeldgasse 13–15 im 12. Bezirk. Der Verein richtet es gemeinsam mit seinem Partnerverein aus, dem <strong>OÖ-Münzensammlerverein Wels</strong>; von <strong>9 bis 11 Uhr</strong> gibt es eine <strong>Philatelietags-Marke der Österreichischen Post</strong>.",
+      "## Was man dort findet",
+      "Angekündigt sind Ansichtskarten, Briefmarken, Telefonwertkarten, Vignetten, Heimatbelege und Münzen; so steht der Termin auch im Kalender des Verbands Österreichischer Philatelistenvereine. Wie viele Tische es werden, veröffentlicht der Verein nicht. Einen Eintrittspreis nennen weder der Verein noch der Verband.",
+      "## Wer dahintersteht",
+      "Meteor wurde am 27. Jänner 1982 als „Erster Österreichischer Postkartenverein“ gegründet, das Treffen fällt also auf die Woche seines 45. Gründungstags. Begonnen hat der Verein mit Ansichtskarten — Kunst, Zeitbelege, Eisenbahnen, Krampus, Ortsansichten aus dem In- und Ausland —, in den Neunzigerjahren kamen die Telefonwertkarten dazu, später die personalisierte Briefmarke. Laut seiner Vereinsgeschichte hatte Meteor zur Zeit der Telefonkarten rund 1.100 Mitglieder und zählt heute rund 500, in ganz Österreich und im benachbarten Ausland. Die Vereinszeitung „Meteor-Nachrichten“ erscheint seit Oktober 1992.",
+      "Wer zwischen den Treffen tauschen will: Die Vereinsabende sind nach Angaben des Vereins jeden <strong>Mittwoch von 15 bis 19 Uhr</strong> im Vereinslokal, einem Konferenzraum des Plus-Bowling-Centers beim Engelmann in Hernals.",
+      "## Die weiteren Termine 2027",
+      "Nach dem Jänner lädt Meteor 2027 noch zweimal in denselben Saal ein, am <strong>30. Mai</strong> und am <strong>19. September</strong>, jeweils von 8:30 bis 13:30 Uhr. Der Verein bittet, vor jeder Veranstaltung beim Veranstalter nachzufragen, ob sie stattfindet.",
+      "## Davor und danach",
+      "Der Festsaal liegt im selben Haus wie die <a href=\"/veranstaltungen/vinyl-cd-boerse-moses-records-wien-2026/\" title=\"Schallplattenbörse Wien: Längenfeldgasse, Dezember 2026\">Vinyl- und CD-Börse von Moses-Records</a>. Eine Woche vorher, am 17. Jänner, gibt es beim <a href=\"/veranstaltungen/buechersonntag-wohnung-loewenbach-wien-2027/\" title=\"Büchersonntag Wien 2027\">Büchersonntag</a> neben antiquarischen Büchern ebenfalls alte Ansichtskarten.",
+    ],
+    faq: [
+      {
+        q: "Wann ist das Meteor-Sammlertreffen 2027?",
+        a: "Am <strong>Sonntag, 24. Jänner 2027</strong>, von 8:30 bis 13:30 Uhr. Weitere Termine 2027 sind der 30. Mai und der 19. September, zur selben Zeit.",
+      },
+      {
+        q: "Wo findet das Sammlertreffen statt?",
+        a: "Im Festsaal der VHS Meidling, Längenfeldgasse 13–15, 1120 Wien, direkt an der U4/U6-Station Längenfeldgasse.",
+      },
+      {
+        q: "Was kostet der Eintritt?",
+        a: "Einen Eintrittspreis nennen weder der Sammlerverein Meteor noch der Verband Österreichischer Philatelistenvereine in ihrer Ankündigung.",
+      },
+      {
+        q: "Was wird dort getauscht und verkauft?",
+        a: "Ansichtskarten, Briefmarken, Telefonwertkarten, Vignetten, Heimatbelege und Münzen; die Münzen bringt vor allem der Partnerverein, der OÖ-Münzensammlerverein Wels, mit.",
+      },
+      {
+        q: "Wann gibt es die Philatelietags-Marke?",
+        a: "Laut Verein von 9 bis 11 Uhr, ausgegeben von der Österreichischen Post im Saal.",
+      },
+      {
+        q: "Wie erreiche ich den Sammlerverein Meteor?",
+        a: "Über seine Website meteor-sammlerverein.at oder bei den Vereinsabenden, jeden Mittwoch von 15 bis 19 Uhr im Plus-Bowling-Center beim Engelmann in Hernals.",
+      },
+    ],
+    related: [
+      {
+        href: "/veranstaltungen/vinyl-cd-boerse-moses-records-wien-2026/",
+        eyebrow: "Dasselbe Haus",
+        title: "Vinyl- und CD-Börse Wien (Moses-Records)",
+        text: "Die Plattenbörse in der VHS Längenfeldgasse: rund 100 Aussteller, 2027 wieder ab März.",
+      },
+      {
+        href: "/veranstaltungen/buechersonntag-wohnung-loewenbach-wien-2027/",
+        eyebrow: "17. Jänner, Innere Stadt",
+        title: "Büchersonntag Wien 2027",
+        text: "Eine Woche davor: antiquarische Bücher, Ansichtskarten und Vintage-Fotos.",
+      },
+      {
+        href: "/veranstaltungen/schallplatten-metalboerse-gasometer-wien-2027/",
+        eyebrow: "10. Jänner, Gasometer",
+        title: "Schallplatten- und Metalbörse 2027",
+        text: "Die erste Börse des Jahres: Vinyl, CDs und DVDs in der Raiffeisen Halle Gasometer.",
+      },
+      {
+        href: "/veranstaltungen/kunsteisbahn-engelmann-2026-27/",
+        eyebrow: "Hernals",
+        title: "Kunsteisbahn Engelmann",
+        text: "Eislaufen auf einem Dach in Hernals; beim Engelmann hat auch Meteor sein Vereinslokal.",
+      },
+      {
+        href: "/veranstaltungen/kuerbisfest-am-himmel-2026/",
+        eyebrow: "Cobenzl",
+        title: "Kürbisfest am Himmel 2026",
+        text: "Der Herbst davor: über 200 Kürbissorten am Cobenzl, Eintritt frei.",
+      },
+    ],
+    expertise:
+      "Bei Tauschtreffen dieser Art sind die ersten Stunden die besten: Um 8:30 Uhr sind die Kisten noch nicht durchwühlt, gegen Mittag packen die ersten Händler ein. Für Briefmarken gehören Pinzette und Lupe in die Tasche, für Ansichtskarten ein steifer Umschlag oder eine Schachtel, damit die Ecken heil bleiben. Bargeld in kleinen Scheinen ist bei Sammlertischen üblich. Wer die Philatelietags-Marke will, kommt vor 11 Uhr; und wer eine Liste fehlender Nummern aus dem Katalog dabeihat, findet an den Tischen schneller, was er sucht.",
   },
 ];
