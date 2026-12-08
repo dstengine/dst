@@ -46167,6 +46167,102 @@
           "/covers/homo-faber-2-national-gallery-yerevan-2026-1024.webp"
         ]
       ]
+    },
+    "/covers/trialogue-armenian-traditional-instruments-cafesjian-yerevan-2026.jpg": {
+      "width": 1024,
+      "height": 1024,
+      "avif": [
+        [
+          480,
+          "/covers/trialogue-armenian-traditional-instruments-cafesjian-yerevan-2026-480.avif"
+        ],
+        [
+          768,
+          "/covers/trialogue-armenian-traditional-instruments-cafesjian-yerevan-2026-768.avif"
+        ],
+        [
+          1024,
+          "/covers/trialogue-armenian-traditional-instruments-cafesjian-yerevan-2026-1024.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "/covers/trialogue-armenian-traditional-instruments-cafesjian-yerevan-2026-480.webp"
+        ],
+        [
+          768,
+          "/covers/trialogue-armenian-traditional-instruments-cafesjian-yerevan-2026-768.webp"
+        ],
+        [
+          1024,
+          "/covers/trialogue-armenian-traditional-instruments-cafesjian-yerevan-2026-1024.webp"
+        ]
+      ]
+    },
+    "/covers/tonelab-christmas-fest-yerevan-2026.jpg": {
+      "width": 1024,
+      "height": 1024,
+      "avif": [
+        [
+          480,
+          "/covers/tonelab-christmas-fest-yerevan-2026-480.avif"
+        ],
+        [
+          768,
+          "/covers/tonelab-christmas-fest-yerevan-2026-768.avif"
+        ],
+        [
+          1024,
+          "/covers/tonelab-christmas-fest-yerevan-2026-1024.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "/covers/tonelab-christmas-fest-yerevan-2026-480.webp"
+        ],
+        [
+          768,
+          "/covers/tonelab-christmas-fest-yerevan-2026-768.webp"
+        ],
+        [
+          1024,
+          "/covers/tonelab-christmas-fest-yerevan-2026-1024.webp"
+        ]
+      ]
+    },
+    "/covers/smithereens-tonelab-yerevan-2026.jpg": {
+      "width": 1024,
+      "height": 1024,
+      "avif": [
+        [
+          480,
+          "/covers/smithereens-tonelab-yerevan-2026-480.avif"
+        ],
+        [
+          768,
+          "/covers/smithereens-tonelab-yerevan-2026-768.avif"
+        ],
+        [
+          1024,
+          "/covers/smithereens-tonelab-yerevan-2026-1024.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "/covers/smithereens-tonelab-yerevan-2026-480.webp"
+        ],
+        [
+          768,
+          "/covers/smithereens-tonelab-yerevan-2026-768.webp"
+        ],
+        [
+          1024,
+          "/covers/smithereens-tonelab-yerevan-2026-1024.webp"
+        ]
+      ]
     }
   },
   "vien.lol": {
