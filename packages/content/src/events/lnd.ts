@@ -344,7 +344,7 @@ export const items: EventItem[] = [
   {
     slug: "halloween-hampton-court-palace-2026",
     createdAt: "2026-09-08T22:51:25+04:00",
-    updatedAt: "2026-11-17T01:40:00+00:00",
+    updatedAt: "2026-12-08T01:35:00+00:00",
     site: "lnd",
     image: "/covers/halloween-hampton-court-palace-2026.jpg",
     imageAlt: "A dark blue crenellated roofline with three towers of different heights rising from it, the tallest carrying a small red flag",
@@ -436,6 +436,12 @@ export const items: EventItem[] = [
     // Same half-term week: the three pages a reader choosing a day out
     // that week is deciding between.
     related: [
+      {
+        href: "/events/snowdrop-sale-myddelton-house-gardens-2027/",
+        eyebrow: "Enfield, 30 January",
+        title: "Snowdrop Sale at Myddelton House",
+        text: "Lee Valley's annual snowdrop sale in E.A. Bowles's garden, which is free to enter.",
+      },
       {
         href: "/events/winter-at-the-wetlands-walthamstow-2026/",
         eyebrow: "Walthamstow, December",
@@ -4548,7 +4554,7 @@ export const items: EventItem[] = [
   {
     slug: "wassail-day-dulwich-village-orchard-2027",
     createdAt: "2026-11-14T11:40:00+00:00",
-    updatedAt: "2026-11-17T15:18:00+00:00",
+    updatedAt: "2026-12-08T01:35:00+00:00",
     site: "lnd",
     image: "/covers/wassail-day-dulwich-village-orchard-2027.jpg",
     imageAlt: "Two bare cut-paper apple trees hung with red apples and slices of toast, a small bonfire between them under a low orange sun, two white birds on a branch",
@@ -4621,6 +4627,12 @@ export const items: EventItem[] = [
     ],
     related: [
       {
+        href: "/events/snowdrop-sale-myddelton-house-gardens-2027/",
+        eyebrow: "Enfield, 30 January",
+        title: "Snowdrop Sale at Myddelton House",
+        text: "Lee Valley's annual snowdrop sale in E.A. Bowles's garden, which is free to enter.",
+      },
+      {
         href: "/events/london-parade-new-years-day-2027/",
         eyebrow: "1 January",
         title: "London Parade on New Year's Day",
@@ -4645,7 +4657,7 @@ export const items: EventItem[] = [
   {
     slug: "winter-at-the-wetlands-walthamstow-2026",
     createdAt: "2026-11-17T01:40:00+00:00",
-    updatedAt: "2026-11-17T15:14:00+00:00",
+    updatedAt: "2026-12-08T01:35:00+00:00",
     site: "lnd",
     image: "/covers/winter-at-the-wetlands-walthamstow-2026.jpg",
     imageAlt: "A cut-paper winter reservoir at night: a small brick house with a chimney on the far bank under a pale full moon, an orange heron by bare birches and a red sleigh on the near shore",
@@ -4734,6 +4746,12 @@ export const items: EventItem[] = [
     ],
     related: [
       {
+        href: "/events/snowdrop-sale-myddelton-house-gardens-2027/",
+        eyebrow: "Enfield, 30 January",
+        title: "Snowdrop Sale at Myddelton House",
+        text: "Lee Valley's annual snowdrop sale in E.A. Bowles's garden, which is free to enter.",
+      },
+      {
         href: "/events/santas-grotto-alexandra-palace-2026/",
         eyebrow: "Haringey, 4–23 December",
         title: "Santa's Grotto at Alexandra Palace",
@@ -4754,5 +4772,100 @@ export const items: EventItem[] = [
     ],
     expertise:
       "One might choose this over a department-store grotto precisely because it is not one: forty-five minutes of a proper little play, a hide to creep into and a reserve full of herons outside the door. Book a session on the Monday or Tuesday before Christmas if the diary allows, when the weekend crowds are elsewhere, and take the relaxed nine thirty-five if the small members of the party prefer a quieter room. Arrive half an hour early and walk out along the reservoirs first; the light goes by four, and the reserve shuts with it.",
+  },
+  {
+    slug: "snowdrop-sale-myddelton-house-gardens-2027",
+    createdAt: "2026-12-08T01:35:00+00:00",
+    updatedAt: "2026-12-08T01:35:00+00:00",
+    site: "lnd",
+    image: "/covers/snowdrop-sale-myddelton-house-gardens-2027.jpg",
+    imageAlt: "A cut-paper winter meadow on a navy ground, drifts of white snowdrops with a few red and purple flowers, bare white birches either side of a plain pale Georgian house behind a picket fence",
+    imageKind: "generated",
+    imageWidth: 1024,
+    imageHeight: 1024,
+    title: "Ultimate Snowdrop Sale at Myddelton House Gardens 2027: snowdrops in E.A. Bowles's garden",
+    cardTitle: "Snowdrop Sale at Myddelton House",
+    titleSeo: "Myddelton House Snowdrop Sale, London: January 2027",
+    summary:
+      "The Ultimate Snowdrop Sale at Myddelton House Gardens, Enfield, north London: Saturday 30 January 2027. Lee Valley Regional Park's annual sale of specialist snowdrops, in E.A. Bowles's garden, which is free to enter and open 10am to 4pm; car parking is £3.",
+    start: "2027-01-30",
+    utcOffset: "+00:00",
+    venue: "Myddelton House Gardens, Bulls Cross, Enfield, EN2 9HG",
+    geo: { name: "Myddelton House Gardens", lat: 51.674625, lng: -0.060907 },
+    city: "London",
+    country: "United Kingdom",
+    organizer: "Lee Valley Regional Park Authority",
+    category: "Markets",
+    ticket: {
+      url: "https://www.visitleevalley.org.uk/event-listings/ultimate-snowdrop-sale",
+      label: "Event details from Lee Valley Regional Park",
+    },
+    source: {
+      name: "Lee Valley Regional Park",
+      url: "https://www.visitleevalley.org.uk/event-listings/ultimate-snowdrop-sale",
+      verifiedOn: "2026-12-08",
+    },
+    body: [
+      "The <strong>Ultimate Snowdrop Sale</strong> is the annual snowdrop day at <strong>Myddelton House Gardens</strong> in Enfield, the garden of the plantsman <strong>E.A. Bowles</strong>, now looked after by <strong>Lee Valley Regional Park Authority</strong>. In 2027 it falls on <strong>Saturday 30 January</strong>. The park bills it as its annual sale with the best seller in the country, and it is one of the first dates in the London snowdrop season.",
+      "## Times and entry",
+      "So far the park has published the date and the place, and promises more details on its event page later. When this page was checked it had not yet given the sale's hours or said whether the sale itself has a charge, so take neither for granted until it does.",
+      "What is settled is the garden around it. Myddelton House Gardens are <strong>open daily from 10am to 4pm</strong> and are <strong>free to enter</strong>, with donations welcome towards the Rock Garden project. The house itself is closed to the public, apart from a few opening dates in the year.",
+      "## The garden in late January",
+      "Edward Augustus Bowles, born in 1865, spent his life at Myddelton House and became one of the great gardeners of the twentieth century. He was self-taught, and so expert on the crocus that he was known as the Crocus King. In the <strong>Alpine Meadow</strong>, which he modelled on his plant-hunting holidays in the Pyrenees, a mass of <strong>snowdrops and crocuses</strong> comes up from late winter into spring, followed by daffodils and camassia.",
+      "There is more to see on a cold morning: the <strong>New River Lawn</strong>, which keeps the footprint of the seventeenth-century waterway that once ran through the garden; the rebuilt <strong>Victorian glasshouse</strong>, with four climatic zones; and the beds of contorted plants Bowles called the Lunatic Asylum. The <strong>Bowles Tea Room</strong> serves hot and cold food, and the small <strong>Bowles Museum</strong> beside it tells his story.",
+      "## Getting there",
+      "The garden is at <strong>Bulls Cross, Enfield, EN2 9HG</strong> (what3words title.token.sweep), in the London Borough of Enfield. Car parking costs <strong>£3</strong>, and Blue Badge holders park free with the park's annual pass. The site is inside the <strong>Ultra Low Emission Zone</strong>, so check your vehicle on Transport for London's website before driving. Wheelchairs can be borrowed, first come, first served, from the shed by the accessible parking bays.",
+      "Note that the garden is <strong>closed from 25 December to 3 January</strong> and reopens on 4 January.",
+      "## Other winter days out in London",
+      "Before the snowdrops comes the orchard: London Wildlife Trust's free <a href=\"/events/wassail-day-dulwich-village-orchard-2027/\" title=\"Wassail Day at Dulwich Orchard, London: January 2027\">Wassail Day</a> in Dulwich on 9 January. In north-east London this December there is <a href=\"/events/winter-at-the-wetlands-walthamstow-2026/\" title=\"Winter at the Wetlands, Walthamstow, London: December 2026\">Winter at the Wetlands</a> in Walthamstow, and in the south-west, until 3 January, <a href=\"/events/winter-palace-hampton-court-2026/\" title=\"Winter Palace at Hampton Court 2026, London: dates, tickets\">Winter Palace</a>, the Christmas Beast Ball at Hampton Court.",
+    ],
+    faq: [
+      {
+        q: "When is the Myddelton House snowdrop sale in 2027?",
+        a: "On Saturday 30 January 2027, at Myddelton House Gardens in Enfield. Lee Valley Regional Park has not yet published the sale's hours; the garden itself opens from 10am to 4pm.",
+      },
+      {
+        q: "Is it free to visit Myddelton House Gardens?",
+        a: "Yes, the garden is free to enter, with donations welcome. The park has not yet said whether the snowdrop sale has a charge of its own.",
+      },
+      {
+        q: "Where is Myddelton House Gardens, and is there parking?",
+        a: "At Bulls Cross, Enfield, EN2 9HG, in north London. Car parking is £3, and the site is inside the Ultra Low Emission Zone.",
+      },
+      {
+        q: "Will there be snowdrops in flower at the end of January?",
+        a: "The park says snowdrops and crocuses carpet Bowles's Alpine Meadow from late winter into spring, so late January falls at the start of the season.",
+      },
+      {
+        q: "Who was E.A. Bowles?",
+        a: "Edward Augustus Bowles (born 1865), the self-taught gardener, artist and botanist who made the garden at Myddelton House, his lifelong home. He was known as the Crocus King.",
+      },
+      {
+        q: "Is the garden open over Christmas?",
+        a: "It closes from 25 December to 3 January and reopens on 4 January 2027. On Christmas Eve it opens 10am to 3pm.",
+      },
+    ],
+    related: [
+      {
+        href: "/events/wassail-day-dulwich-village-orchard-2027/",
+        eyebrow: "Dulwich, 9 January",
+        title: "Wassail Day at Dulwich Village Orchard",
+        text: "London Wildlife Trust wakes the apple trees: toast on the branches, crafts and folk music, free.",
+      },
+      {
+        href: "/events/winter-at-the-wetlands-walthamstow-2026/",
+        eyebrow: "Walthamstow, December",
+        title: "Winter at the Wetlands",
+        text: "London Wildlife Trust's Christmas show with Santa at Walthamstow Wetlands, nine days from 5 December.",
+      },
+      {
+        href: "/events/winter-palace-hampton-court-2026/",
+        eyebrow: "Hampton Court, until 3 January",
+        title: "Winter Palace at Hampton Court",
+        text: "The Christmas Beast Ball: mythical beasts, puppets and actors in Henry VIII's Apartments and Kitchens.",
+      },
+    ],
+    expertise:
+      "The serious galanthophile arrives at opening time, for the rarest varieties are always the first to go, and one should come with a bag, a little cash and a firm idea of how many bulbs one's border can honestly take. The rest of us may go more slowly: a turn round the Alpine Meadow to see Bowles's own snowdrops in the grass, then the tea room before the light goes at four. Do look at the park's page in the week before, since the hours of the sale itself are still to be announced.",
   },
 ];
