@@ -802,8 +802,9 @@ describe("where a guide's links lead", () => {
       const n = node(g, "2026-11-09");
       if (g.event !== "lollapalooza-india") {
         // EDC México names its own three, Tomorrowland Winter its
-        // forty-seven and Nameless its one, each pinned in its own test.
-        if (g.event !== "edc-mexico" && g.event !== "tomorrowland-winter" && g.event !== "nameless") assert.ok(!("performer" in n), `${g.event}/${g.slug}`);
+        // forty-seven, Nameless its one and Pa'l Norte its three, each
+        // pinned in its own test.
+        if (g.event !== "edc-mexico" && g.event !== "tomorrowland-winter" && g.event !== "nameless" && g.event !== "pal-norte") assert.ok(!("performer" in n), `${g.event}/${g.slug}`);
         continue;
       }
       assert.equal(n.eventStatus, "https://schema.org/EventScheduled");
@@ -863,6 +864,49 @@ describe("where a guide's links lead", () => {
     assert.deepEqual(n.offers, offers);
     assert.deepEqual(node("2026-12-22").offers, offers);
     assert.ok(!("offers" in node("2027-02-22")));
+  });
+
+  // Pa'l Norte's MusicEvent (card 2026-12-08-pal-norte-es, the SEO lead's
+  // gate-1 note 6 and gate-3 notes 1 and 2): the organiser's three days,
+  // dates only, scheduled; Parque Fundidora at the organiser's own 2026
+  // point; Apodaca Group with no sameAs; the three headliners, one a day,
+  // each the organiser's (lineup.headliners); and the three passes on sale
+  // on 8 December at Ticketmaster México, each at the organiser's price and
+  // in stock. From the take-down (expires.prices, 19 January 2027) each
+  // offer keeps its name, hop and seller and loses price, currency and
+  // availability, and after the edition there is none.
+  test("Pa'l Norte's MusicEvent names its three headliners and offers three priced passes until the take-down", () => {
+    const ev = events.find((e) => e.slug === "pal-norte");
+    const g = guides.find((x) => x.event === "pal-norte");
+    const node = (day) => rules.musicEvent(ev, g, rules.mainPage(g), day);
+    const n = node("2026-12-08");
+    assert.equal(n.name, "Tecate Pa'l Norte 2027");
+    assert.equal(n.eventStatus, "https://schema.org/EventScheduled");
+    assert.equal(n.startDate, "2027-03-26");
+    assert.equal(n.endDate, "2027-03-28");
+    assert.deepEqual(n.location.geo, { "@type": "GeoCoordinates", latitude: 25.678225, longitude: -100.289574 });
+    assert.equal(n.location.name, "Parque Fundidora");
+    assert.equal(n.location.address.postalCode, "64010");
+    assert.deepEqual(n.organizer, { "@type": "Organization", name: "Apodaca Group" });
+    const heads = ev.sheet.lineup.headliners;
+    assert.deepEqual(n.performer.map((p) => [p["@type"], p.name]), ["Travis Scott", "Post Malone", "Charli XCX"].map((name) => ["PerformingGroup", name]));
+    for (const p of n.performer) assert.ok(Object.values(heads).includes(p.name), `${p.name} is not one of the organiser's headliners`);
+    const offer = (go, name, price) => ({
+      "@type": "Offer", name,
+      ...(price ? { price, priceCurrency: "MXN", availability: "https://schema.org/InStock" } : {}),
+      url: `https://fest.one/go/pal-norte-${go}/`, seller: { "@type": "Organization", name: "Ticketmaster México" },
+    });
+    assert.deepEqual(n.offers, [
+      offer("ticketmaster-general", "Abono General, 3 días", 5590),
+      offer("ticketmaster-general-plus", "Abono General Plus, 3 días", 6375),
+      offer("ticketmaster-hospitality", "Abono Hospitality, 3 días", 26165),
+    ]);
+    assert.deepEqual(node("2027-01-19").offers, [
+      offer("ticketmaster-general", "Abono General, 3 días"),
+      offer("ticketmaster-general-plus", "Abono General Plus, 3 días"),
+      offer("ticketmaster-hospitality", "Abono Hospitality, 3 días"),
+    ]);
+    assert.ok(!("offers" in node("2027-03-29")));
   });
 
   // Tomorrowland Winter's MusicEvent (card 2026-11-16, CTO gate 3): the
