@@ -518,7 +518,7 @@ export const items: EventItem[] = [
   {
     slug: "vienna-halloween-run-2026",
     createdAt: "2026-09-08T22:51:25+04:00",
-    updatedAt: "2026-12-07T02:35:00+01:00",
+    updatedAt: "2026-12-11T00:25:00+01:00",
     site: "vien",
     image: "/covers/vienna-halloween-run-2026.jpg",
     imageAlt: "Eine helle Laufbahn, die in die Bildmitte führt, gesäumt von Bäumen mit rotem Herbstlaub",
@@ -585,6 +585,12 @@ export const items: EventItem[] = [
       },
     ],
     related: [
+      {
+        href: "/veranstaltungen/eisbaerlauf-lcc-wien-prater-2027/",
+        eyebrow: "17. Jänner 2027, Prater Hauptallee",
+        title: "1. Eisbärlauf des LCC Wien 2027",
+        text: "Halbmarathon, 14 oder 7 Kilometer im Prater, 30 Euro Nenngeld; der erste von drei Läufen zum Eisbärcup.",
+      },
       {
         href: "/veranstaltungen/internationales-sammlertreffen-meteor-wien-2027/",
         eyebrow: "24. Jänner, VHS Meidling",
@@ -695,7 +701,7 @@ export const items: EventItem[] = [
   {
     slug: "kuerbisfest-am-himmel-2026",
     createdAt: "2026-09-08T22:51:25+04:00",
-    updatedAt: "2026-12-07T02:35:00+01:00",
+    updatedAt: "2026-12-11T00:25:00+01:00",
     site: "vien",
     image: "/covers/kuerbisfest-am-himmel-2026.jpg",
     imageAlt: "Ein breiter Haufen runder Papierscheiben in Rot, Grün, Ocker und Creme, in vielen verschiedenen Größen",
@@ -759,6 +765,12 @@ export const items: EventItem[] = [
       },
     ],
     related: [
+      {
+        href: "/veranstaltungen/eisbaerlauf-lcc-wien-prater-2027/",
+        eyebrow: "17. Jänner 2027, Prater Hauptallee",
+        title: "1. Eisbärlauf des LCC Wien 2027",
+        text: "Halbmarathon, 14 oder 7 Kilometer im Prater, 30 Euro Nenngeld; der erste von drei Läufen zum Eisbärcup.",
+      },
       {
         href: "/veranstaltungen/internationales-sammlertreffen-meteor-wien-2027/",
         eyebrow: "24. Jänner, VHS Meidling",
@@ -3270,7 +3282,7 @@ export const items: EventItem[] = [
   {
     slug: "wiener-silvesterlauf-2026",
     createdAt: "2026-11-08T02:35:00+01:00",
-    updatedAt: "2026-11-17T15:18:00+00:00",
+    updatedAt: "2026-12-11T00:25:00+01:00",
     site: "vien",
     image: "/covers/wiener-silvesterlauf-2026.jpg",
     imageAlt: "Eine große Läufergruppe in roten, orangen und grünen Shirts mit Partyhüten auf einer verschneiten Allee, am Ende ein Kuppelbau",
@@ -3348,6 +3360,12 @@ export const items: EventItem[] = [
     ],
     related: [
       {
+        href: "/veranstaltungen/eisbaerlauf-lcc-wien-prater-2027/",
+        eyebrow: "17. Jänner 2027, Prater Hauptallee",
+        title: "1. Eisbärlauf des LCC Wien 2027",
+        text: "Halbmarathon, 14 oder 7 Kilometer im Prater, 30 Euro Nenngeld; der erste von drei Läufen zum Eisbärcup.",
+      },
+      {
         href: "/veranstaltungen/adventlauf-lcc-wien-prater-2026/",
         eyebrow: "6. Dezember, Prater Hauptallee",
         title: "Adventlauf des LCC Wien 2026",
@@ -3384,7 +3402,7 @@ export const items: EventItem[] = [
   {
     slug: "adventlauf-lcc-wien-prater-2026",
     createdAt: "2026-11-09T02:35:00+01:00",
-    updatedAt: "2026-11-17T15:18:00+00:00",
+    updatedAt: "2026-12-11T00:25:00+01:00",
     site: "vien",
     image: "/covers/adventlauf-lcc-wien-prater-2026.jpg",
     imageAlt: "Läuferinnen und Läufer in roten Jacken auf einer verschneiten Allee zwischen kahlen Bäumen, vorne eine Adventkerze mit zwei Flammen",
@@ -3463,6 +3481,12 @@ export const items: EventItem[] = [
       },
     ],
     related: [
+      {
+        href: "/veranstaltungen/eisbaerlauf-lcc-wien-prater-2027/",
+        eyebrow: "17. Jänner 2027, Prater Hauptallee",
+        title: "1. Eisbärlauf des LCC Wien 2027",
+        text: "Halbmarathon, 14 oder 7 Kilometer im Prater, 30 Euro Nenngeld; der erste von drei Läufen zum Eisbärcup.",
+      },
       {
         href: "/veranstaltungen/wiener-silvesterlauf-2026/",
         eyebrow: "31. Dezember, Ringstraße",
@@ -5605,5 +5629,120 @@ export const items: EventItem[] = [
     ],
     expertise:
       "Bei Tauschtreffen dieser Art sind die ersten Stunden die besten: Um 8:30 Uhr sind die Kisten noch nicht durchwühlt, gegen Mittag packen die ersten Händler ein. Für Briefmarken gehören Pinzette und Lupe in die Tasche, für Ansichtskarten ein steifer Umschlag oder eine Schachtel, damit die Ecken heil bleiben. Bargeld in kleinen Scheinen ist bei Sammlertischen üblich. Wer die Philatelietags-Marke will, kommt vor 11 Uhr; und wer eine Liste fehlender Nummern aus dem Katalog dabeihat, findet an den Tischen schneller, was er sucht.",
+  },
+  {
+    slug: "eisbaerlauf-lcc-wien-prater-2027",
+    createdAt: "2026-12-11T00:25:00+01:00",
+    updatedAt: "2026-12-11T00:25:00+01:00",
+    site: "vien",
+    image: "/covers/eisbaerlauf-lcc-wien-prater-2027.jpg",
+    imageAlt: "Ein weißer Eisbär aus Papier geht über eine lange, gerade Allee zwischen kahlen Kastanienbäumen, ein roter Weg führt in die Tiefe, am Rand Pfosten mit hellblauen Schleifen, eine blasse Wintersonne im Dunst",
+    imageKind: "generated",
+    imageWidth: 1024,
+    imageHeight: 1024,
+    title: "1. Eisbärlauf des LCC Wien 2027: Halbmarathon, 14 und 7 Kilometer im Prater",
+    cardTitle: "1. Eisbärlauf des LCC Wien",
+    titleSeo: "Eisbärlauf Wien 2027: Prater Hauptallee, 17. Jänner",
+    summary:
+      "Der 1. Eisbärlauf des LCC Wien ist am Sonntag, 17. Jänner 2027, um 10 Uhr in der Prater Hauptallee: Halbmarathon, 14 oder 7 Kilometer auf der flachen 7-Kilometer-Runde. Das Nenngeld beträgt 30 Euro bei Online-Anmeldung bis 13. Jänner; der Lauf eröffnet die dreiteilige Serie um den Eisbärcup.",
+    start: "2027-01-17",
+    startTime: "10:00",
+    endTime: "12:30",
+    utcOffset: "+01:00",
+    venue: "Prater Hauptallee",
+    city: "Wien",
+    country: "Österreich",
+    organizer: "LCC Wien",
+    category: "Sport",
+    tickets: { priceFrom: 30, priceTo: 35, currency: "EUR" },
+    // Die Anmeldung läuft über Pentek Payment, das Portal des Zeitnehmers
+    // Pentek Timing, im Auftrag des LCC Wien; p=1728 ist der Einzellauf,
+    // p=1729 die Cup-Anmeldung für alle drei Läufe.
+    ticket: {
+      url: "https://pentek-payment.at/ppay.php?p=1728",
+      label: "Anmeldung bei Pentek",
+    },
+    source: {
+      name: "LCC Wien — Ausschreibung 1. Eisbärlauf 2027",
+      url: "https://www.lcc-wien.at/index.php?option=com_content&view=article&id=362",
+      verifiedOn: "2026-12-11",
+    },
+    body: [
+      "Zwei Wochen nach dem Silvesterlauf ist der <strong>LCC Wien</strong> wieder im Prater: Der <strong>1. Internationale LCC-Eisbärlauf</strong> ist am <strong>Sonntag, 17. Jänner 2027</strong>, Start um <strong>10 Uhr</strong> auf der <strong>Prater Hauptallee</strong>. Gelaufen wird ein <strong>Halbmarathon</strong>, dazu als Rahmenbewerbe <strong>14</strong> und <strong>7 Kilometer</strong>. Es ist der 681. Lauf in der Geschichte des Vereins und zugleich der erste Wertungslauf zum 26. Eisbärcup.",
+      "## Die Strecke",
+      "Start und Ziel liegen auf der Hauptallee dort, wo der Marathonweg beim Parkplatz des Stadionbads in die Allee mündet. Gelaufen wird auf der traditionellen <strong>7-Kilometer-Runde</strong> des Vereins: laut Veranstalter völlig eben, frei von Autoverkehr, mit Kilometertafeln markiert und nach den Regeln der AIMS vermessen. Die 7 Kilometer sind eine Runde, die 14 Kilometer zwei, der Halbmarathon drei — in der dritten Runde ist der Wendepunkt um die fehlenden 97 Meter versetzt, Start und Ziel bleiben dieselben. <strong>Zielschluss ist um 12:30 Uhr</strong>, für den Halbmarathon bleiben also zweieinhalb Stunden.",
+      "## Was es kostet",
+      "Das Nenngeld beträgt <strong>30 Euro</strong> bei Online-Anmeldung. Wer sich erst bei der persönlichen Anmeldung am Donnerstag oder Samstag vor dem Lauf nachmeldet, zahlt 33 Euro; für den Renntag nennt die Ausschreibung an einer Stelle 35 Euro, an einer anderen 33 Euro — wer mit 35 Euro kommt, ist auf der sicheren Seite. Wer gleich <strong>alle drei Eisbärläufe</strong> online bucht, zahlt <strong>85 Euro</strong>; persönlich nachgemeldet kostet die Cup-Anmeldung 90 Euro, am Renntag 100 Euro. Bei Nichtteilnahme gibt es das Startgeld nicht zurück, eine Nenngeldversicherung bietet Pentek an.",
+      "Gemessen wird netto mit Chip. Wer keinen eigenen Champion Chip hat, mietet bei der Startnummernausgabe einen Green Chip um 4 Euro oder kauft einen gelben um 33 Euro; Cup-Starter bekommen um 8 Euro einen orangen Chip, der für alle drei Läufe gilt. Andersfarbige Chips lesen die Messanlagen nicht.",
+      "## Anmeldung und Startnummern",
+      "Online meldet man sich bis <strong>Mittwoch, 13. Jänner 2027, 24 Uhr</strong> bei Pentek Timing an. Persönlich anmelden und die Startnummer holen kann man am <strong>Donnerstag, 14. Jänner</strong>, von 16 bis 21 Uhr im <strong>LCC-Laufsportzentrum</strong> im Ernst-Happel-Stadion (Meiereistraße 7, Sektor C/D), am <strong>Freitag, 15. Jänner</strong>, von 16 bis 19 Uhr und am <strong>Samstag, 16. Jänner</strong>, von 15 bis 18 Uhr im WeMove Running Store Wien Mitte (The Mall, Landstraßer Hauptstraße 1b, 2. Stock). Am Renntag gibt es Startnummern und Nachmeldungen von <strong>8 bis 9:30 Uhr</strong> im Laufsportzentrum. Teilnehmen darf jede und jeder, auch ohne Vereinszugehörigkeit.",
+      "## Der Eisbärcup",
+      "Der Eisbärlauf ist eine Serie aus drei Läufen über den Winter; der 17. Jänner ist der erste, die Termine des zweiten und dritten hat der LCC Wien noch nicht veröffentlicht. Gewertet wird dreifach: nach Altersklassen in jedem Bewerb; im <strong>Cup</strong>, in den die zwei besten Halbmarathon-Zeiten eingehen — dafür muss man bei allen drei Läufen gestartet sein und mindestens zwei Halbmarathons beendet haben; und als <strong>Finisher</strong>: Wer bei allen drei Eisbärläufen ins Ziel kommt, egal über welche Distanz, bekommt die <strong>Eisbär-Medaille</strong> und ein Eisbär-Funktionsshirt. Das Shirt gibt es vor dem zweiten Lauf, die Medaille nach dem dritten.",
+      "Im Jänner 2026 gab LCC-Präsident Peter Pfannl den Startschuss zum ersten Eisbärlauf im Eisbärkostüm; zum dritten Lauf im März kamen nach dem Bericht des Vereins etwa 1.400 Läuferinnen und Läufer.",
+      "## Im Ziel",
+      "Im Ziel gibt es Tee, Obst und Schnitten, an der Strecke Gatorade und Wasser. Umkleiden und Duschen im Laufsportzentrum sind gratis, ein Kästchen kostet 4 Euro, gegen einen Ausweis als Pfand und solange welche frei sind. Die <strong>Siegerehrung</strong> ist um etwa <strong>13:30 Uhr</strong> im LCC-Laufsportzentrum, mit Pokalen auch für die Altersklassen.",
+      "## Davor",
+      "Der letzte Lauf des Vereins im alten Jahr ist der <a href=\"/veranstaltungen/wiener-silvesterlauf-2026/\" title=\"Silvesterlauf Wien 2026: Ringstraße, 31. Dezember\">Wiener Silvesterlauf</a> am 31. Dezember auf der Ringstraße. Auf derselben Hauptallee liefen im Dezember der <a href=\"/veranstaltungen/adventlauf-lcc-wien-prater-2026/\" title=\"Adventlauf Wien 2026: Prater Hauptallee, 6. Dezember\">Adventlauf des LCC</a> und Ende Oktober der <a href=\"/veranstaltungen/vienna-halloween-run-2026/\" title=\"Vienna Halloween Run 2026: Halloween-Lauf im Prater\">Vienna Halloween Run</a>.",
+    ],
+    programme: [
+      { heading: "8:00 bis 9:30 Uhr — Startnummern und Nachmeldung", text: "Im LCC-Laufsportzentrum im Ernst-Happel-Stadion, Meiereistraße 7, Sektor C/D." },
+      { heading: "10:00 Uhr — Start", text: "Halbmarathon, 14 und 7 Kilometer gemeinsam, Start und Ziel auf der Prater Hauptallee beim Marathonweg." },
+      { heading: "12:30 Uhr — Zielschluss", text: "Bis dahin müssen auch die Halbmarathonläufer im Ziel sein." },
+      { heading: "ca. 13:30 Uhr — Siegerehrung", text: "Im LCC-Laufsportzentrum, Pokale auch für die Altersklassen." },
+    ],
+    faq: [
+      {
+        q: "Wann ist der Eisbärlauf 2027 in Wien?",
+        a: "Der erste Eisbärlauf ist am <strong>Sonntag, 17. Jänner 2027</strong>, Start um 10 Uhr in der Prater Hauptallee, Zielschluss um 12:30 Uhr. Die Termine des zweiten und dritten Laufs der Serie hat der LCC Wien noch nicht veröffentlicht.",
+      },
+      {
+        q: "Welche Distanzen gibt es beim Eisbärlauf?",
+        a: "Halbmarathon, 14 Kilometer und 7 Kilometer. Alle laufen auf derselben flachen 7-Kilometer-Runde im Prater: eine Runde, zwei Runden oder drei.",
+      },
+      {
+        q: "Was kostet die Anmeldung zum Eisbärlauf?",
+        a: "30 Euro bei Online-Anmeldung bis 13. Jänner 2027, 33 Euro bei persönlicher Nachmeldung am 14. oder 16. Jänner, am Renntag bis zu 35 Euro. Alle drei Eisbärläufe zusammen kosten online 85 Euro. Einen Leih-Chip gibt es um 4 Euro.",
+      },
+      {
+        q: "Wie funktioniert der Eisbärcup?",
+        a: "In den Cup gehen die zwei besten Halbmarathon-Zeiten der drei Läufe ein; man muss bei allen dreien gestartet sein und mindestens zwei Halbmarathons beendet haben. Wer alle drei Läufe beendet, über welche Distanz auch immer, bekommt die Eisbär-Medaille und ein Funktionsshirt.",
+      },
+      {
+        q: "Wo hole ich die Startnummer?",
+        a: "Am 14. Jänner von 16 bis 21 Uhr und am Renntag von 8 bis 9:30 Uhr im LCC-Laufsportzentrum im Ernst-Happel-Stadion, am 15. Jänner von 16 bis 19 Uhr und am 16. Jänner von 15 bis 18 Uhr im WeMove Running Store Wien Mitte.",
+      },
+      {
+        q: "Muss ich Vereinsmitglied sein?",
+        a: "Nein. Teilnehmen darf jede und jeder, auch ohne Vereinszugehörigkeit.",
+      },
+    ],
+    related: [
+      {
+        href: "/veranstaltungen/wiener-silvesterlauf-2026/",
+        eyebrow: "31. Dezember, Ringstraße",
+        title: "Wiener Silvesterlauf 2026",
+        text: "Der Lauf davor, ebenfalls vom LCC Wien: 5.350 Meter auf der Ringstraße, Start um 11 Uhr.",
+      },
+      {
+        href: "/veranstaltungen/adventlauf-lcc-wien-prater-2026/",
+        eyebrow: "6. Dezember, Prater Hauptallee",
+        title: "Adventlauf des LCC Wien 2026",
+        text: "Dieselbe Hauptallee im Advent: 3 oder 10 Kilometer und 3 Kilometer Walking.",
+      },
+      {
+        href: "/veranstaltungen/vienna-halloween-run-2026/",
+        eyebrow: "Prater Hauptallee",
+        title: "Vienna Halloween Run 2026",
+        text: "Dieselbe Allee im Herbst: im Dunkeln, gern verkleidet, 2,5 oder 5 Kilometer.",
+      },
+      {
+        href: "/veranstaltungen/kuerbisfest-am-himmel-2026/",
+        eyebrow: "Cobenzl",
+        title: "Kürbisfest am Himmel 2026",
+        text: "Der Herbst am Westrand der Stadt: über 200 Kürbissorten am Cobenzl.",
+      },
+    ],
+    expertise:
+      "Mitte Jänner um 10 Uhr hat es in Wien oft um null Grad, und auf der langen, geraden Hauptallee gibt es kaum Schutz vor Wind; für den Halbmarathon lohnen Handschuhe und eine Schicht, die man nach der ersten Runde nicht bereut. Die 7-Kilometer-Runde ist flach und gut markiert, wer den Halbmarathon läuft, sieht sie dreimal. Das Laufsportzentrum liegt im Ernst-Happel-Stadion, gleich bei der U2-Station Stadion: Dort holt man die Startnummer, zieht sich um und duscht danach gratis. Wer überlegt, alle drei Läufe zu machen, bucht am besten gleich die Serie online: 85 statt dreimal 30 Euro.",
   },
 ];
