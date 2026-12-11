@@ -870,16 +870,19 @@ describe("where a guide's links lead", () => {
   // gate-1 note 6 and gate-3 notes 1 and 2): the organiser's three days,
   // dates only, scheduled; Parque Fundidora at the organiser's own 2026
   // point; Apodaca Group with no sameAs; the three headliners, one a day,
-  // each the organiser's (lineup.headliners); and the three passes on sale
-  // on 8 December at Ticketmaster México, each at the organiser's price and
-  // in stock. From the take-down (expires.prices, 19 January 2027) each
-  // offer keeps its name, hop and seller and loses price, currency and
-  // availability, and after the edition there is none.
-  test("Pa'l Norte's MusicEvent names its three headliners and offers three priced passes until the take-down", () => {
+  // each the organiser's (lineup.headliners); and the passes on sale on 11
+  // December at Ticketmaster México, each at the organiser's price and in
+  // stock: three three-day passes through their own hops, and one two-day
+  // pass a tier through the organiser's tickets page, where the days are
+  // picked (the SEO lead's round-4 ruling 3, after the critic). From the
+  // take-down (expires.prices, 22 January 2027) each offer keeps its name,
+  // hop and seller and loses price, currency and availability, and after the
+  // edition there is none.
+  test("Pa'l Norte's MusicEvent names its three headliners and offers seven priced passes until the take-down", () => {
     const ev = events.find((e) => e.slug === "pal-norte");
     const g = guides.find((x) => x.event === "pal-norte");
     const node = (day) => rules.musicEvent(ev, g, rules.mainPage(g), day);
-    const n = node("2026-12-08");
+    const n = node("2026-12-11");
     assert.equal(n.name, "Tecate Pa'l Norte 2027");
     assert.equal(n.eventStatus, "https://schema.org/EventScheduled");
     assert.equal(n.startDate, "2027-03-26");
@@ -900,11 +903,20 @@ describe("where a guide's links lead", () => {
       offer("ticketmaster-general", "Abono General, 3 días", 5590),
       offer("ticketmaster-general-plus", "Abono General Plus, 3 días", 6375),
       offer("ticketmaster-hospitality", "Abono Hospitality, 3 días", 26165),
+      offer("tickets", "Abono General, 2 días", 4110),
+      offer("tickets", "Abono General Plus, 2 días", 4445),
+      offer("tickets", "Abono Ascendente, 2 días", 7080),
+      offer("tickets", "Abono VIP, 2 días", 9490),
     ]);
-    assert.deepEqual(node("2027-01-19").offers, [
+    assert.deepEqual(node("2027-01-21").offers, n.offers);
+    assert.deepEqual(node("2027-01-22").offers, [
       offer("ticketmaster-general", "Abono General, 3 días"),
       offer("ticketmaster-general-plus", "Abono General Plus, 3 días"),
       offer("ticketmaster-hospitality", "Abono Hospitality, 3 días"),
+      offer("tickets", "Abono General, 2 días"),
+      offer("tickets", "Abono General Plus, 2 días"),
+      offer("tickets", "Abono Ascendente, 2 días"),
+      offer("tickets", "Abono VIP, 2 días"),
     ]);
     assert.ok(!("offers" in node("2027-03-29")));
   });

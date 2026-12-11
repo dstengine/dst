@@ -7,8 +7,11 @@
 // set in at the paths they name and their comments beside them; the scout's
 // added not_found lines are one item keyed "add", since a key cannot index a
 // list (copy.ts, resolve). The card's working notes (the segment, the SERP)
-// are no page's facts and stay on the card. The copy is the writer's round 1
-// with round 2's and round 3's blocks in place of the ones they replace,
+// are no page's facts and stay on the card. The scout's repairs after the
+// critic (11 December 2026: the two-day passes) are set in the same way.
+// The copy is the writer's round 1 with round 2's and round 3's blocks in
+// place of the ones they replace, and round 4's and round 5's after the
+// critic,
 // [key] tags as written but one: [price_notes.tiers_include.General Plus]
 // takes the selector form, since a tag stops at a space. The build's
 // placings, not the copy's words:
@@ -20,10 +23,12 @@
 //   an arrow, anchored on that phrase (anchors);
 // - each day's "Lista completa …, como la publica el organizador:" is a
 //   paragraph of its own, and the names after it a row (kind "row");
-// - the {{until prices}} spans hold every price, phase and "agotado" of 8
-//   December 2026 and the sentences that name them, and " y cuánto cuestan"
-//   in the main page's tickets heading, from 19 January 2027 (expires.prices;
-//   the fest director and the SEO lead at gates 2 and 3);
+// - the {{until prices}} spans hold every price, phase and "agotado" of 11
+//   December 2026 and the sentences that name them, " y cuánto cuestan" in
+//   the main page's tickets heading, the boletos "Precios" heading and
+//   " o boletos por día" in its two-day heading, from 22 January 2027
+//   (expires.prices; the fest director and the SEO lead at gates 2 and 3,
+//   and at gate 2 again after the critic);
 // - a subpage's crumb is its tab label.
 //
 // The layout is what tools/record-blocks.mjs reads: each record opens on a
@@ -38,7 +43,7 @@ export const events: FestEvent[] = [
   {
     slug: "pal-norte",
     createdAt: "2026-12-08T11:00:00+04:00",
-    updatedAt: "2026-12-08T11:00:00+04:00",
+    updatedAt: "2026-12-11T09:49:00+04:00",
     // "Pa'l Norte", as readers type it and as every title says it; the
     // organiser's "Tecate Pa'l Norte" is the h1, the guide's name and the
     // markup's (event.name, event.short_name).
@@ -46,15 +51,21 @@ export const events: FestEvent[] = [
     edition: { start: "2027-03-26", end: "2027-03-28" },
     // Keys the copy cites that hold no readOn of their own or above them:
     // the scout's notes on prices and sellers, read with the rest of section
-    // 1 on 8 December 2026 (s2, s4).
+    // 1 on 8 December 2026 (s2, s4); the tiers' "Incluye" lists re-read word
+    // for word on 11 December (price_notes.tiers_include_readOn), and the
+    // scout's record of when the two-day passes appeared, of that day. The
+    // fees line ("Más cargos por servicio") was read on every priced pass on
+    // s2 on 11 December (scout, after the critic).
     readOverrides: {
-      "price_notes.fees": "2026-12-08",
-      "price_notes.tiers_include": "2026-12-08",
-      "price_notes.tiers_include.General": "2026-12-08",
-      "price_notes.tiers_include[General Plus]": "2026-12-08",
-      "price_notes.tiers_include.Ascendente": "2026-12-08",
-      "price_notes.tiers_include.VIP": "2026-12-08",
-      "price_notes.tiers_include.Hospitality": "2026-12-08",
+      "price_notes.fees": "2026-12-11",
+      "price_notes.tiers_include": "2026-12-11",
+      "price_notes.tiers_include.General": "2026-12-11",
+      "price_notes.tiers_include[General Plus]": "2026-12-11",
+      "price_notes.tiers_include.Ascendente": "2026-12-11",
+      "price_notes.tiers_include.VIP": "2026-12-11",
+      "price_notes.tiers_include.Hospitality": "2026-12-11",
+      "price_notes.tiers_include_readOn": "2026-12-11",
+      two_day_added: "2026-12-11",
       "seller_notes.box_office": "2026-12-08",
       "seller_notes.day_of_sale": "2026-12-08",
       "seller_notes.official_resale": "2026-12-08",
@@ -64,13 +75,18 @@ export const events: FestEvent[] = [
     // the one point, the organiser's own of 2026 (venue.organiser_geo_2026,
     // s9); the address of venue.address cut into its parts without a changed
     // character; the organiser as its JSON-LD names it (event.organiser,
-    // s1), with no sameAs, since apodaca.com.mx was not opened. Three offers,
-    // the three passes on sale on 8 December at Ticketmaster México through
-    // their own hops, each at the organiser's price (prices.0, .1, .4, s2),
-    // in stock as read, until the prices expire; then each keeps its name,
-    // hop and seller (the SEO lead's gate-3 note 1). No validFrom, since the
+    // s1), with no sameAs, since apodaca.com.mx was not opened. Seven offers,
+    // the passes on sale on 11 December at Ticketmaster México, each at the
+    // organiser's price, in stock as read, until the prices expire; then each
+    // keeps its name, hop and seller (the SEO lead's gate-3 note 1). The three
+    // three-day passes go through their own hops (prices.0, .2, .8, s2). The
+    // four two-day passes are one offer a tier, since a tier's price is the
+    // same for all three pairs (prices.1, .3, .5, .7, s25), through the
+    // organiser's tickets page, where the reader picks the days and its button
+    // opens that pair at Ticketmaster: no hop per pair (the SEO lead's round-4
+    // rulings 3 and 4, after the critic). No validFrom, since the
     // 1 December sale is the press's, and no priceValidUntil, since no
-    // source ends a sale. Ascendente and VIP, sold out, have none. The
+    // source ends a sale. The three-day Ascendente and VIP, sold out, have none. The
     // performers are the organiser's three headliners, one a day
     // (lineup.headliners, s3; the SEO lead's gate-3 note 2).
     markup: {
@@ -81,8 +97,12 @@ export const events: FestEvent[] = [
       organizer: { name: "Apodaca Group" },
       offers: [
         { seller: "Ticketmaster México", go: "ticketmaster-general", name: "Abono General, 3 días", availability: "InStock", price: { key: "prices.0", currency: "MXN" } },
-        { seller: "Ticketmaster México", go: "ticketmaster-general-plus", name: "Abono General Plus, 3 días", availability: "InStock", price: { key: "prices.1", currency: "MXN" } },
-        { seller: "Ticketmaster México", go: "ticketmaster-hospitality", name: "Abono Hospitality, 3 días", availability: "InStock", price: { key: "prices.4", currency: "MXN" } },
+        { seller: "Ticketmaster México", go: "ticketmaster-general-plus", name: "Abono General Plus, 3 días", availability: "InStock", price: { key: "prices.2", currency: "MXN" } },
+        { seller: "Ticketmaster México", go: "ticketmaster-hospitality", name: "Abono Hospitality, 3 días", availability: "InStock", price: { key: "prices.8", currency: "MXN" } },
+        { seller: "Ticketmaster México", go: "tickets", name: "Abono General, 2 días", availability: "InStock", price: { key: "prices.1", currency: "MXN" } },
+        { seller: "Ticketmaster México", go: "tickets", name: "Abono General Plus, 2 días", availability: "InStock", price: { key: "prices.3", currency: "MXN" } },
+        { seller: "Ticketmaster México", go: "tickets", name: "Abono Ascendente, 2 días", availability: "InStock", price: { key: "prices.5", currency: "MXN" } },
+        { seller: "Ticketmaster México", go: "tickets", name: "Abono VIP, 2 días", availability: "InStock", price: { key: "prices.7", currency: "MXN" } },
       ],
       performers: [
         { key: "lineup.headliners.viernes", name: "Travis Scott" },
@@ -205,28 +225,116 @@ export const events: FestEvent[] = [
           official: true,
           note: "the organiser's FAQ button 'Ir a Ticketmaster' on s2; customer help 'Centro de ayuda Ticketmaster' s8",
           source: "s2",
-          readOn: "2026-12-08",
+          readOn: "2026-12-11",
         },
         {
           name: "Ticketmaster — Abono General 3 días",
           url: "https://www.ticketmaster.com.mx/abono-general-3-dias-tecate-pal-monterrey-26-03-2027/event/140065578A2B3154",
           official: true,
           source: "s2",
-          readOn: "2026-12-08",
+          readOn: "2026-12-11",
         },
         {
           name: "Ticketmaster — Abono General Plus 3 días",
           url: "https://www.ticketmaster.com.mx/abono-general-plus-3-dias-tecate-monterrey-26-03-2027/event/140065579300425C",
           official: true,
           source: "s2",
-          readOn: "2026-12-08",
+          readOn: "2026-12-11",
         },
         {
           name: "Ticketmaster — Abono Hospitality 3 días",
           url: "https://www.ticketmaster.com.mx/abono-hospitality-3-dias-tecate-pal-monterrey-26-03-2027/event/14006556BCA59C6F",
           official: true,
           source: "s2",
-          readOn: "2026-12-08",
+          readOn: "2026-12-11",
+        },
+        // Twelve two-day Ticketmaster events (scout, 11 December 2026), URLs as
+        // in passes, each official as the organiser links it when the reader
+        // picks the pair (s2, s25). Not linked anywhere: the three-day
+        // Ascendente and VIP events (sold out; the organiser renders no link).
+        {
+          name: "Ticketmaster — Abono General 2 días, viernes y sábado",
+          url: "https://www.ticketmaster.com.mx/abono-general-2-dias-viernes-y-monterrey-26-03-2027/event/14006566AA6AB357",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono General 2 días, sábado y domingo",
+          url: "https://www.ticketmaster.com.mx/abono-general-2-dias-sabado-y-monterrey-27-03-2027/event/14006566CDB01FC4",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono General 2 días, viernes y domingo",
+          url: "https://www.ticketmaster.com.mx/abono-general-2-dias-viernes-y-monterrey-26-03-2027/event/14006566C0E7EFF0",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono General Plus 2 días, viernes y sábado",
+          url: "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-viernes-monterrey-26-03-2027/event/14006566A9F3B195",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono General Plus 2 días, sábado y domingo",
+          url: "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-sabado-monterrey-27-03-2027/event/14006566D3D1360F",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono General Plus 2 días, viernes y domingo",
+          url: "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-viernes-monterrey-26-03-2027/event/14006566CB8718FA",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono Ascendente 2 días, viernes y sábado",
+          url: "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-viernes-y-monterrey-26-03-2027/event/14006566C128F077",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono Ascendente 2 días, sábado y domingo",
+          url: "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-27-03-2027/event/14006566C436F8DE",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono Ascendente 2 días, viernes y domingo",
+          url: "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-viernes-y-monterrey-26-03-2027/event/14006566CFA126D4",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono VIP 2 días, viernes y sábado",
+          url: "https://www.ticketmaster.com.mx/abono-vip-2-dias-viernes-y-monterrey-26-03-2027/event/14006566BDE4E7DB",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono VIP 2 días, sábado y domingo",
+          url: "https://www.ticketmaster.com.mx/abono-vip-2-dias-sabado-y-monterrey-27-03-2027/event/14006566DCC151BE",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          name: "Ticketmaster — Abono VIP 2 días, viernes y domingo",
+          url: "https://www.ticketmaster.com.mx/abono-vip-2-dias-viernes-y-monterrey-26-03-2027/event/14006566C292F443",
+          official: true,
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
         },
       ],
       seller_notes: {
@@ -270,14 +378,218 @@ export const events: FestEvent[] = [
           readOn: "2026-12-08",
         },
       },
-      // 6. The comment on prices and the price labels' sources are corrected.
-      // On s2 (Spanish), only General reads "Abono 3 Días". General Plus, Ascendente, VIP and
-      // Hospitality read just "Abono". On s17 (English) all five read "3-day", and the three
-      // Ticketmaster URLs s2 links carry "3-dias". The three-day reading rests on s17 and
-      // those URLs. The round-1 comment "all 'Abono 3 Días'" and the caveat sentence
-      // "every tier is 'Abono 3 Días'" are withdrawn. Amounts, phases and "Agotado" are
-      // unchanged on today's re-read: 5,590 Fase Final, 6,375 Fase 2, Ascendente and VIP
-      // Agotado, 26,165 Fase 2, "Más cargos por servicio. Sujeto a disponibilidad."
+      // NEW. Every pass the organiser lists on s2/s17 on 11 Dec 2026, as shown and linked.
+      // price in MXN, "Más cargos por servicio. Sujeto a disponibilidad." on every priced pass (s2).
+      // English labels on s17: "3-day", "2-day", "Friday & Saturday", "Saturday & Sunday",
+      // "Friday & Sunday", "Final Phase", "Phase 2", "Single Phase", "Sold out".
+      passes: [
+        {
+          tier: "General",
+          pass: "Abono 3 Días",
+          days: [26, 27, 28],
+          amount: 5590,
+          phase: "Fase Final",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-general-3-dias-tecate-pal-monterrey-26-03-2027/event/140065578A2B3154",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "General",
+          pass: "Abono 2 Días",
+          pair: "Viernes y Sábado",
+          days: [26, 27],
+          amount: 4110,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-general-2-dias-viernes-y-monterrey-26-03-2027/event/14006566AA6AB357",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "General",
+          pass: "Abono 2 Días",
+          pair: "Sábado y Domingo",
+          days: [27, 28],
+          amount: 4110,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-general-2-dias-sabado-y-monterrey-27-03-2027/event/14006566CDB01FC4",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "General",
+          pass: "Abono 2 Días",
+          pair: "Viernes y Domingo",
+          days: [26, 28],
+          amount: 4110,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-general-2-dias-viernes-y-monterrey-26-03-2027/event/14006566C0E7EFF0",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "General Plus",
+          pass: "Abono 3 Días",
+          days: [26, 27, 28],
+          amount: 6375,
+          phase: "Fase 2",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-general-plus-3-dias-tecate-monterrey-26-03-2027/event/140065579300425C",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "General Plus",
+          pass: "Abono 2 Días",
+          pair: "Viernes y Sábado",
+          days: [26, 27],
+          amount: 4445,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-viernes-monterrey-26-03-2027/event/14006566A9F3B195",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "General Plus",
+          pass: "Abono 2 Días",
+          pair: "Sábado y Domingo",
+          days: [27, 28],
+          amount: 4445,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-sabado-monterrey-27-03-2027/event/14006566D3D1360F",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "General Plus",
+          pass: "Abono 2 Días",
+          pair: "Viernes y Domingo",
+          days: [26, 28],
+          amount: 4445,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-general-plus-2-dias-viernes-monterrey-26-03-2027/event/14006566CB8718FA",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "Ascendente",
+          pass: "Abono 3 Días",
+          days: [26, 27, 28],
+          status: "Agotado",
+          url: "none linked",
+          note: "no price shown; the data holds a Ticketmaster URL (…/abono-ascendente-3-dias-tecate-pal-monterrey-26-03-2027/event/14006557A00A5E8B) but the page renders no link for a sold-out pass: do not link it",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "Ascendente",
+          pass: "Abono 2 Días",
+          pair: "Viernes y Sábado",
+          days: [26, 27],
+          amount: 7080,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-viernes-y-monterrey-26-03-2027/event/14006566C128F077",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "Ascendente",
+          pass: "Abono 2 Días",
+          pair: "Sábado y Domingo",
+          days: [27, 28],
+          amount: 7080,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-27-03-2027/event/14006566C436F8DE",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "Ascendente",
+          pass: "Abono 2 Días",
+          pair: "Viernes y Domingo",
+          days: [26, 28],
+          amount: 7080,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-viernes-y-monterrey-26-03-2027/event/14006566CFA126D4",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "VIP",
+          pass: "Abono 3 Días",
+          days: [26, 27, 28],
+          status: "Agotado",
+          url: "none linked",
+          note: "as Ascendente; data URL …/abono-vip-3-dias-tecate-pal-monterrey-26-03-2027/event/1400655798DD4EB0, not rendered as a link: do not link it",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "VIP",
+          pass: "Abono 2 Días",
+          pair: "Viernes y Sábado",
+          days: [26, 27],
+          amount: 9490,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-vip-2-dias-viernes-y-monterrey-26-03-2027/event/14006566BDE4E7DB",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "VIP",
+          pass: "Abono 2 Días",
+          pair: "Sábado y Domingo",
+          days: [27, 28],
+          amount: 9490,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-vip-2-dias-sabado-y-monterrey-27-03-2027/event/14006566DCC151BE",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "VIP",
+          pass: "Abono 2 Días",
+          pair: "Viernes y Domingo",
+          days: [26, 28],
+          amount: 9490,
+          phase: "Fase Única",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-vip-2-dias-viernes-y-monterrey-26-03-2027/event/14006566C292F443",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          tier: "Hospitality",
+          pass: "Abono",
+          days: [26, 27, 28],
+          amount: 26165,
+          phase: "Fase 2",
+          status: "on sale",
+          url: "https://www.ticketmaster.com.mx/abono-hospitality-3-dias-tecate-pal-monterrey-26-03-2027/event/14006556BCA59C6F",
+          note: "s2 says only 'Abono'; s17 says '3-day'; no two-day Hospitality",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+      ],
+      // Ticketmaster slugs are as the organiser links them (some truncated: "viernes-y-", "viernes-", "sabado-y-").
+      // Note the Sábado y Domingo events carry the date 27-03-2027 in their URL; the others 26-03-2027.
+      // The visible page shows only the default URL per tier in its static HTML (5 links:
+      // General 3d, General Plus 3d, Ascendente 2d V+S, VIP 2d V+S, Hospitality); the other
+      // pairs' URLs are what the page links when the reader picks that pair (component + s25).
+      // REPLACES prices.0–prices.4 (8 Dec). Re-read 11 Dec: the three 8 Dec amounts are unchanged
+      // and now carry readOn 2026-12-11; eight priced rows are new; prices.2/prices.3 are now
+      // 3-day-only rows. All expire 2027-01-22 (six weeks from 11 Dec) unless re-read again.
       prices: [
         {
           label: "General, abono 3 días",
@@ -285,9 +597,17 @@ export const events: FestEvent[] = [
           amount: 5590,
           currency: "MXN",
           seller: "Ticketmaster México",
-          // s5 is added to prices.0's sources only for the "3 días" in its URL.
           source: ["s2", "s17"],
-          readOn: "2026-12-08",
+          readOn: "2026-12-11",
+        },
+        {
+          label: "General, abono 2 días (viernes y sábado, sábado y domingo o viernes y domingo)",
+          phase: "Fase Única",
+          amount: 4110,
+          currency: "MXN",
+          seller: "Ticketmaster México",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
         },
         {
           label: "General Plus, abono 3 días",
@@ -295,31 +615,60 @@ export const events: FestEvent[] = [
           amount: 6375,
           currency: "MXN",
           seller: "Ticketmaster México",
-          source: ["s2", "s17", "s6"],
-          readOn: "2026-12-08",
+          source: ["s2", "s17"],
+          readOn: "2026-12-11",
+        },
+        {
+          label: "General Plus, abono 2 días (cualquiera de los tres pares)",
+          phase: "Fase Única",
+          amount: 4445,
+          currency: "MXN",
+          seller: "Ticketmaster México",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
         },
         {
           label: "Ascendente, abono 3 días",
           status: "Agotado",
-          source: ["s2", "s17"],
-          readOn: "2026-12-08",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          label: "Ascendente, abono 2 días (cualquiera de los tres pares)",
+          phase: "Fase Única",
+          amount: 7080,
+          currency: "MXN",
+          seller: "Ticketmaster México",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
         },
         {
           label: "VIP, abono 3 días",
           status: "Agotado",
-          source: ["s2", "s17"],
-          readOn: "2026-12-08",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
         },
         {
-          label: "Hospitality, abono 3 días",
+          label: "VIP, abono 2 días (cualquiera de los tres pares)",
+          phase: "Fase Única",
+          amount: 9490,
+          currency: "MXN",
+          seller: "Ticketmaster México",
+          source: ["s2", "s17", "s25"],
+          readOn: "2026-12-11",
+        },
+        {
+          label: "Hospitality, abono (3 días)",
           phase: "Fase 2",
           amount: 26165,
           currency: "MXN",
           seller: "Ticketmaster México",
-          source: ["s2", "s17", "s7"],
-          readOn: "2026-12-08",
+          source: ["s2", "s17"],
+          readOn: "2026-12-11",
         },
       ],
+      // The price is the same for all three pairs within a tier (s25). "Fase Única" is the
+      // organiser's phase name for every two-day pass ("Single Phase" on s17).
       price_notes: {
         fees: "service charges on top, amount not stated by the organiser (Ticketmaster page unreadable)",
         // s2, organiser's lists, abridged
@@ -330,6 +679,14 @@ export const events: FestEvent[] = [
           VIP: "Ascendente + acceso a zonas VIP, pit lateral con vista a escenarios principales, guardarropa, conserjería",
           Hospitality: "VIP + baterías para celular, barra libre de bebidas internacionales, gastronomía gourmet de cortesía, lounge, spa",
         },
+        // UNCHANGED, re-read 11 Dec: price_notes.tiers_include. The five tiers' "Incluye"
+        // lists on s2 are word for word as on 8 Dec (General 9 items, General Plus 2,
+        // Ascendente 6, VIP 10, Hospitality 15). A two-day pass shows the same list as its
+        // tier's three-day pass; the organiser does not say a two-day pass includes less.
+        // Also unchanged: the conditions line, the tickets FAQ on s2 and s4 (taquilla, venta el
+        // día del evento, boleto perdido, no reingreso), lockers ("Próximamente… reservar tu
+        // locker en línea", s4), the home page (s1) dates and JSON-LD (still no offers in it).
+        tiers_include_readOn: "2026-12-11",
         // Native reader's question: does Crónica (s14) support "preventa"?
         early_phase: {
           s14_wording: "'La primera fase de boletos inició con la preventa y venta de los abonos tempraneros, popularmente llamada \"Venta sin cartel\"', and, earlier, uncertainty grew 'tras agotarse los boletos de la primera fase'",
@@ -338,8 +695,26 @@ export const events: FestEvent[] = [
           other_use: "Crónica also uses 'preventa' for a possible bank-card presale ('se desconoce si existirá una preventa para tarjetahabientes'). Nothing on the organiser's pages read today names a preventa.",
           figures: "General $4,820, General Plus $5,975, Ascendente $7,480, VIP $10,105 (s14, media): still NOT for print as figures",
           source: "s14",
-          readOn: "2026-12-08",
+          // Re-read by the executor on 11 December 2026 (FIX round 2, curl, 200):
+          // the three quoted phrases stand word for word. It sits in the price
+          // spans, which may run only 42 days past their oldest reading.
+          readOn: "2026-12-11",
         },
+      },
+      // NEW. One-day tickets: none for 2027.
+      single_day_2027: {
+        value: "No one-day ('Individual') ticket is offered for 2027 on s2 or s17 (11 Dec 2026).",
+        note: "The page data (s25) still holds a 'single-day' offer per tier flagged paused, with 2026 Ticketmaster events (sale 2025-10-28 to 2026-03-30); paused offers are never shown. Information only, NOT for print: it neither says 2026 had day tickets to the reader nor promises any for 2027.",
+        source: ["s2", "s17", "s25"],
+        readOn: "2026-12-11",
+      },
+      // NEW. When the two-day passes appeared.
+      two_day_added: {
+        absent: "8 Dec 2026, 05:49 GMT (round 1; also the executor's 8 Dec captures, per critic B1)",
+        present: "11 Dec 2026 (this reading)",
+        organiser_data: "saleStartDate 2026-12-09 on every 'two-day-pass' offer (s25). The component never displays this field.",
+        print: "Safe: 'desde diciembre de 2026 el organizador también vende abonos de 2 días'. The exact '9 de diciembre' rests on undisplayed page data: not for print as a date.",
+        media_hint: "the official Facebook video '2-Day Passes March 26-28…' (about 7 Dec, round 1 caveat) — social, not a source",
       },
       age: {
         // "No existe una edad mínima para ingresar al festival"
@@ -622,10 +997,12 @@ export const events: FestEvent[] = [
           seen: "people also ask (q6)",
           answer_from: ["s14"],
         },
+        // Replaced after the critic (scout, 11 December 2026).
         {
-          q: "¿Hay boletos por día o abono de dos días?",
-          seen: "inferred from the official Facebook '2-Day Passes' video in the SERP video block (q2–q4, q7)",
-          answer_from: ["s2"],
+          q: "¿Hay boletos por día o abonos de dos días para el Pal Norte 2027?",
+          seen: "official Facebook '2-Day Passes' video in the SERP video block (q2–q4, q7, 8 Dec); the organiser's s2 selector since Dec 2026",
+          answer_from: ["s2", "s17"],
+          answer: "Abono de 2 días sí (tres pares, General, General Plus, Ascendente y VIP); boleto de un día no; Hospitality solo abono completo.",
         },
         {
           q: "¿A qué hora empieza el Pal Norte y cuándo salen los horarios?",
@@ -794,6 +1171,11 @@ export const events: FestEvent[] = [
           url: "https://web.archive.org/web/20260903221025/https://www.tecatepalnorte.com/",
           kind: "organiser",
         },
+        s25: {
+          label: "Tecate Pa'l Norte — Boletos, datos de la página (módulo JS de la página /boletos, read 11 Dec 2026; the file name is a build hash and will change: audit only, never linked)",
+          url: "https://www.tecatepalnorte.com/_app/immutable/chunks/CbSp1q4m.js",
+          kind: "organiser",
+        },
       },
       not_found: [
         "Gate and closing hours for 2027 (2026 JSON-LD said 13:00 to 23:59; nothing for 2027)",
@@ -802,7 +1184,8 @@ export const events: FestEvent[] = [
         "Official app (organiser: before the event)",
         // not_found, superseding entries
         "Ticketmaster service fees as a figure and payment plans. The ticket limit is now found (8, s5–s7). The unit price shown is not broken down (see seller_notes.ticketmaster_unit_price).",
-        "Any 2-day or 1-day pass: only an official Facebook video title in the SERP; not on s2 or s17",
+        // not_found.5 superseded after the critic (scout, 11 December 2026)
+        "WITHDRAWN (8 Dec: 'Any 2-day or 1-day pass'). Two-day passes are now on s2; one-day: none offered for 2027.",
         "Dates of the next price phase or when 'Fase Final' General ends",
         "Box office dates and place (organiser: only 'en ocasiones especiales'; Auditorio Banamex mention is media only)",
         "Organiser's own line-up announcement post and its time (X/Instagram not readable); date 24 Nov 2026 from media",
@@ -815,6 +1198,9 @@ export const events: FestEvent[] = [
           "0": "An official Metrorrey station list putting Parque Fundidora station on Line 1 (only s16, media)",
           "1": "An official page describing the airport → Y Griega direction of the Express route, its boarding point, hours and fare",
           "2": "When the early 'abono tempranero' phase sold out relative to the 24 Nov line-up reveal",
+          // added after the critic (scout, 11 December 2026)
+          "3": "Ticketmaster's own pages for the twelve two-day events (not opened): their unit price with charges, ticket limit (the 8-per-purchase reading is for s5–s7 only) and age line",
+          "4": "Whether a two-day pass's 'Fase Única' price will change or when it ends",
           key: "add",
         },
       ],
@@ -902,7 +1288,7 @@ export const guides: Guide[] = [
   {
     slug: "es-MX",
     createdAt: "2026-12-08T11:00:00+04:00",
-    updatedAt: "2026-12-08T11:00:00+04:00",
+    updatedAt: "2026-12-11T09:49:00+04:00",
     event: "pal-norte",
     name: "Tecate Pa'l Norte 2027",
     lang: "es-MX",
@@ -910,14 +1296,14 @@ export const guides: Guide[] = [
     path: "/pal-norte/",
     hubLabel: "Español (México)",
     hubBlurb: "Del 26 al 28 de marzo de 2027 en el Parque Fundidora, Monterrey. Cartel por día, boletos en Ticketmaster México, Metro y ruta desde el aeropuerto.",
-    // The prices, phases and sold-out passes were read on 8 December 2026:
+    // The prices, phases and sold-out passes were read on 11 December 2026:
     // 42 days good.
-    expires: { prices: "2027-01-19" },
+    expires: { prices: "2027-01-22" },
     pages: [
       {
         slug: "pal-norte",
         createdAt: "2026-12-08T11:00:00+04:00",
-        updatedAt: "2026-12-08T11:00:00+04:00",
+        updatedAt: "2026-12-11T09:49:00+04:00",
         kind: "main",
         label: "Guía",
         crumb: "Tecate Pa'l Norte 2027",
@@ -942,17 +1328,17 @@ export const guides: Guide[] = [
           { id: "questions", label: "Preguntas" },
           { id: "sources", label: "Fuentes" },
         ],
-        lede: "Tecate Pa'l Norte 2027 será del viernes 26 al domingo 28 de marzo de 2027 en el Parque Fundidora de Monterrey, Nuevo León [editions.0.start] [editions.0.end] [editions.0.days] [venue.name] [venue.city] [venue.region]. El organizador lo presenta como su \"XV aniversario\" [event.edition_label]. Travis Scott encabeza el viernes, Post Malone el sábado y Charli XCX el domingo [lineup.headliners]. {{until prices}}Al 8 de diciembre de 2026, a 108 días del festival, dos de los cinco abonos aparecían agotados en la página de boletos del organizador: Ascendente y VIP [prices.2] [prices.3]. Los otros tres son abonos de tres días y se compran en Ticketmaster México [prices.0] [prices.1] [prices.4] [sellers.0].{{/until}}",
+        lede: "Tecate Pa'l Norte 2027 será del viernes 26 al domingo 28 de marzo de 2027 en el Parque Fundidora de Monterrey, Nuevo León [editions.0.start] [editions.0.end] [editions.0.days] [venue.name] [venue.city] [venue.region]. El organizador lo presenta como su \"XV aniversario\" [event.edition_label]. Travis Scott encabeza el viernes, Post Malone el sábado y Charli XCX el domingo [lineup.headliners]. {{until prices}}Al 11 de diciembre de 2026, a 105 días del festival, en Ascendente y VIP solo quedaban abonos de dos días [prices.5] [prices.7]. Sus abonos de tres días aparecían agotados en la página de boletos del organizador [prices.4] [prices.6]. En Ticketmaster México seguían a la venta los abonos de tres días de General, General Plus y Hospitality, y los de dos días de General y General Plus [prices.0] [prices.2] [prices.8] [prices.1] [prices.3] [sellers.0].{{/until}}",
         sections: [
           {
             id: "que-encuentras",
             heading: "Qué encuentras en esta guía",
-            body: "Esta guía reúne en una sola página, con la fecha en que se consultó cada dato, lo que anuncia el organizador y lo que necesitas para llegar: qué estaciones del Metro quedan junto a Fundidora, cómo moverte desde el aeropuerto, cómo fueron las ediciones de 2025 y 2026 y qué falta por anunciar [transport.1] [transport.4] [editions.1] [editions.2] [not_found.0].",
+            body: "Esta guía reúne en una sola página, con la fecha en que se consultó cada dato, lo que anuncia el organizador y lo que necesitas para llegar: qué estaciones del Metro quedan junto a Fundidora, cómo moverte desde el aeropuerto, cuándo fueron las ediciones de 2025 y 2026, quién encabezó la de 2026 y qué falta por anunciar [transport.1] [transport.4] [editions.1] [editions.2] [editions.1.headliners_by_day] [not_found.0].",
           },
           {
             id: "boletos",
             heading: "Boletos: quién los vende{{until prices}} y cuánto cuestan{{/until}}",
-            body: "Los boletos se venden en Ticketmaster México. El botón de compra de la página de boletos del organizador lleva ahí [sellers.0]. El 8 de diciembre de 2026, cada abono que listaba esa página valía para los tres días [prices.0.label] [sources.s2] [sources.s17]. {{until prices}}Ese día publicaba estos precios de Ticketmaster México, más cargos por servicio. El abono General, en su \"Fase Final\", costaba $5,590 MXN [prices.0]. El General Plus, en \"Fase 2\", $6,375 MXN [prices.1]. El Hospitality, también en \"Fase 2\", $26,165 MXN [prices.4]. Ascendente y VIP estaban agotados ese día [prices.2] [prices.3]. {{/until}}El organizador no dice de cuánto son los cargos por servicio [price_notes.fees]. Según Crónica, la primera fase fue una preventa más barata, la del abono tempranero, que se vendió sin cartel y ya estaba agotada el 24 de noviembre [price_notes.early_phase] [sources.s14]. Qué incluye cada abono, quién atiende si pierdes tu boleto y la pregunta de los abonos de dos días están en la página de boletos. → /pal-norte/boletos/\n\nEnlaces: [Boletos en el sitio oficial](/go/pal-norte-tickets/) · [Abono General en Ticketmaster](/go/pal-norte-ticketmaster-general/) · [Abono General Plus en Ticketmaster](/go/pal-norte-ticketmaster-general-plus/) · [Abono Hospitality en Ticketmaster](/go/pal-norte-ticketmaster-hospitality/).",
+            body: "Los boletos se venden en Ticketmaster México. El botón de compra de la página de boletos del organizador lleva ahí [sellers.0]. El abono de tres días vale para el viernes, el sábado y el domingo [passes.0] [sources.s17]. En diciembre de 2026 el organizador sumó abonos de dos días en todos los tipos menos Hospitality [two_day_added] [passes.1] [passes.5] [passes.9] [passes.13] [passes.16]. Con ellos eliges tus dos días: viernes y sábado, sábado y domingo, o viernes y domingo [passes.1] [passes.2] [passes.3]. {{until prices}}El 11 de diciembre de 2026, esa página publicaba estos precios de Ticketmaster México, más cargos por servicio. En el abono de tres días, el General costaba $5,590 MXN en su \"Fase Final\", el General Plus $6,375 MXN en \"Fase 2\" y el Hospitality $26,165 MXN, también en \"Fase 2\" [prices.0] [prices.2] [prices.8]. El de tres días de Ascendente y VIP estaba agotado [prices.4] [prices.6]. El abono de dos días estaba en \"Fase Única\" y costaba lo mismo en cualquiera de las tres combinaciones [prices.1] [prices.3] [prices.5] [prices.7]. En el de dos días, el General costaba $4,110 MXN, el General Plus $4,445 MXN, el Ascendente $7,080 MXN y el VIP $9,490 MXN [prices.1] [prices.3] [prices.5] [prices.7]. {{/until}}A la compra se suman cargos por servicio, y el organizador no dice de cuánto son [price_notes.fees]. Según Crónica, la primera fase fue una preventa, la del abono tempranero, que se vendió sin cartel y ya estaba agotada el 24 de noviembre [price_notes.early_phase] [sources.s14]. Lo que incluye cada abono y a quién acudir si pierdes tu boleto están en la página de boletos. → /pal-norte/boletos/\n\nEnlaces: [Boletos en el sitio oficial](/go/pal-norte-tickets/) · [Abono General de 3 días en Ticketmaster](/go/pal-norte-ticketmaster-general/) · [Abono General Plus de 3 días en Ticketmaster](/go/pal-norte-ticketmaster-general-plus/) · [Abono Hospitality en Ticketmaster](/go/pal-norte-ticketmaster-hospitality/).",
           },
           {
             id: "fechas",
@@ -1024,58 +1410,58 @@ export const guides: Guide[] = [
           },
         ],
         sourcesHeading: "Fuentes",
-        sources: "Tecate Pa'l Norte, sitio oficial: portada, Boletos y su versión en inglés (Tickets), Lineup y Guía TPN27 (información y preguntas frecuentes), consultados el 8 de diciembre de 2026 [sources.s1] [sources.s2] [sources.s17] [sources.s3] [sources.s4]. Versiones archivadas del sitio oficial en Internet Archive, del 1 de febrero de 2025, el 2 de marzo de 2026, el 3 de septiembre de 2026 y el 10 de noviembre de 2026, para las ediciones anteriores y la fecha en que aparecieron las de 2027 [sources.s10] [sources.s9] [sources.s24] [sources.s11]. Parque Fundidora, páginas de contacto y de preguntas frecuentes, consultadas el 8 de diciembre de 2026 [sources.s12] [sources.s22]. Aeropuerto Internacional de Monterrey (OMA), páginas de transporte público y taxis, consultadas el 8 de diciembre de 2026 [sources.s13] [sources.s18]. Gobierno de Nuevo León, boletín del 27 de marzo de 2026 sobre la Línea 1 [sources.s21]. Crónica, 24 de noviembre de 2026, para la fecha del cartel y la preventa del abono tempranero [sources.s14]. Telediario, 27 de marzo de 2026, para el horario del Metro en 2026 y la línea de la estación Parque Fundidora [sources.s16].",
+        sources: "Tecate Pa'l Norte, sitio oficial: Boletos y su versión en inglés (Tickets), consultadas el 11 de diciembre de 2026 [sources.s2] [sources.s17]. Portada, Lineup y Guía TPN27 (información y preguntas frecuentes), consultados el 8 de diciembre de 2026 [sources.s1] [sources.s3] [sources.s4]. Versiones archivadas del sitio oficial en Internet Archive, del 1 de febrero de 2025, el 2 de marzo de 2026, el 3 de septiembre de 2026 y el 10 de noviembre de 2026, para las ediciones anteriores y la fecha en que aparecieron las de 2027 [sources.s10] [sources.s9] [sources.s24] [sources.s11]. Parque Fundidora, páginas de contacto y de preguntas frecuentes, consultadas el 8 de diciembre de 2026 [sources.s12] [sources.s22]. Aeropuerto Internacional de Monterrey (OMA), páginas de transporte público y taxis, consultadas el 8 de diciembre de 2026 [sources.s13] [sources.s18]. Gobierno de Nuevo León, boletín del 27 de marzo de 2026 sobre la Línea 1 [sources.s21]. Crónica, 24 de noviembre de 2026, para la fecha del cartel y la preventa del abono tempranero [sources.s14]. Telediario, 27 de marzo de 2026, para el horario del Metro en 2026 y la línea de la estación Parque Fundidora [sources.s16].",
       },
       {
         slug: "pal-norte/boletos",
         createdAt: "2026-12-08T11:00:00+04:00",
-        updatedAt: "2026-12-08T11:00:00+04:00",
+        updatedAt: "2026-12-11T09:49:00+04:00",
         kind: "tickets",
         label: "Boletos",
         crumb: "Boletos",
         title: "Pa'l Norte 2027: boletos y abonos — guía del festival",
         description: "Boletos para Tecate Pa'l Norte 2027, del 26 al 28 de marzo en el Parque Fundidora, Monterrey: qué incluye cada abono y quién los vende. Guía del festival.",
         h1: "Boletos para Tecate Pa'l Norte 2027",
-        lede: "Los boletos para Tecate Pa'l Norte 2027, del viernes 26 al domingo 28 de marzo de 2027 en el Parque Fundidora de Monterrey, los vende Ticketmaster México, y la página de boletos del organizador manda ahí [editions.0.start] [editions.0.end] [venue.name] [sellers.0]. El 8 de diciembre de 2026 esa página listaba cinco abonos, todos de tres días: General, General Plus, Ascendente, VIP y Hospitality [prices.0] [prices.1] [prices.2] [prices.3] [prices.4]. Tres seguían a la venta y dos estaban agotados [prices.2] [prices.3].",
+        lede: "Los boletos para Tecate Pa'l Norte 2027, del viernes 26 al domingo 28 de marzo de 2027 en el Parque Fundidora de Monterrey, los vende Ticketmaster México, y la página de boletos del organizador manda ahí [editions.0.start] [editions.0.end] [venue.name] [sellers.0]. Hay cinco tipos de abono: General, General Plus, Ascendente, VIP y Hospitality [price_notes.tiers_include] [passes.0] [passes.4] [passes.8] [passes.12] [passes.16]. En diciembre\u00a0de\u00a02026 el organizador sumó abonos de dos días en todos menos Hospitality, que se quedó solo con el abono de tres días [two_day_added] [passes.1] [passes.5] [passes.9] [passes.13] [passes.16] [sources.s17]. {{until prices}}Al 11 de diciembre de 2026 solo estaban agotados los abonos de tres días de Ascendente y VIP. Todos los demás seguían a la venta [prices.4] [prices.6] [prices.0] [prices.1] [prices.2] [prices.3] [prices.5] [prices.7] [prices.8].{{/until}}",
         sections: [
           {
             id: "precios",
-            heading: "Precios al 8 de diciembre de 2026",
-            body: "{{until prices}}Estos son los precios que el organizador publicaba en su página de boletos el martes 8 de diciembre de 2026, para comprar en Ticketmaster México. A todos se suman cargos por servicio, y la venta está sujeta a disponibilidad [prices.0] [price_notes.fees].\n\n- Abono General, 3 días: $5,590 MXN, en \"Fase Final\" [prices.0]\n- Abono General Plus, 3 días: $6,375 MXN, en \"Fase 2\" [prices.1]\n- Abono Ascendente, 3 días: agotado al 8 de diciembre [prices.2]\n- Abono VIP, 3 días: agotado al 8 de diciembre [prices.3]\n- Abono Hospitality, 3 días: $26,165 MXN, en \"Fase 2\" [prices.4]\n\nLos nombres de las fases son los del organizador ese día. El organizador no publica cuándo termina la \"Fase Final\" del General ni cuándo empieza la siguiente fase de los demás [not_found.6]. Tampoco dice de cuánto son los cargos por servicio [price_notes.fees] [not_found.4]. Según Crónica, la primera fase fue una preventa más barata, la del abono tempranero, que se vendió sin cartel y ya estaba agotada el 24 de noviembre [price_notes.early_phase] [sources.s14].{{/until}}",
+            heading: "{{until prices}}Precios al 11 de diciembre de 2026{{/until}}",
+            body: "{{until prices}}Estos son los precios que el organizador publicaba en su página de boletos el viernes 11 de diciembre de 2026, para comprar en Ticketmaster México. A todos se suman cargos por servicio, y la venta está sujeta a disponibilidad [prices.0] [price_notes.fees] [sources.s2].\n\n- Abono General, 3 días: $5,590 MXN, en \"Fase Final\" [prices.0]\n- Abono General, 2 días: $4,110 MXN, en \"Fase Única\" [prices.1]\n- Abono General Plus, 3 días: $6,375 MXN, en \"Fase 2\" [prices.2]\n- Abono General Plus, 2 días: $4,445 MXN, en \"Fase Única\" [prices.3]\n- Abono Ascendente, 3 días: agotado al 11 de diciembre [prices.4]\n- Abono Ascendente, 2 días: $7,080 MXN, en \"Fase Única\" [prices.5]\n- Abono VIP, 3 días: agotado al 11 de diciembre [prices.6]\n- Abono VIP, 2 días: $9,490 MXN, en \"Fase Única\" [prices.7]\n- Abono Hospitality, 3 días: $26,165 MXN, en \"Fase 2\" [prices.8]\n\nCada abono de dos días costaba lo mismo en cualquiera de las tres combinaciones: viernes y sábado, sábado y domingo, o viernes y domingo [prices.1] [prices.3] [prices.5] [prices.7] [passes.1] [passes.2] [passes.3]. Los nombres de las fases son los del organizador ese día. El organizador no publica cuándo termina la \"Fase Final\" del General, cuándo cambia la \"Fase 2\" ni si la \"Fase Única\" de los abonos de dos días tendrá otro precio [not_found.6] [not_found.add.4]. Tampoco dice de cuánto son los cargos por servicio [price_notes.fees] [not_found.4]. Según Crónica, la primera fase fue una preventa, la del abono tempranero, que se vendió sin cartel y ya estaba agotada el 24 de noviembre [price_notes.early_phase] [sources.s14].{{/until}}",
           },
           {
             id: "que-incluye",
             heading: "Qué incluye cada abono",
-            body: "Cada abono suma algo al anterior, según la lista del organizador [price_notes.tiers_include].\n\n- **General**: entrada a los ocho escenarios del festival, hidratación gratuita, el Callejón del Postre, renta de lockers, cajeros y asistencia médica. El organizador lo resume como \"más de 150 bandas\", \"35 horas de música\" y \"más de 50 opciones gastronómicas\" [price_notes.tiers_include.General].\n- **General Plus**: lo del General, más baños exclusivos dentro de la zona General [price_notes.tiers_include[General Plus]].\n- **Ascendente**: lo del General con baños exclusivos, más mesas comunes, una barra exclusiva, zonas de descanso y un circuito cerrado hacia el escenario principal [price_notes.tiers_include.Ascendente].\n- **VIP**: lo del Ascendente, más acceso a las zonas VIP, un pit lateral con vista a los escenarios principales, guardarropa y conserjería [price_notes.tiers_include.VIP].\n- **Hospitality**: lo del VIP, más baterías para el celular, bebidas y comida gourmet de cortesía, un lounge y spa [price_notes.tiers_include.Hospitality].\n\n{{until prices}}Entre el General y el General Plus hay $785 MXN de diferencia en el precio publicado, y en la lista del organizador lo que cambia son los baños [prices.0] [prices.1] [price_notes.tiers_include[General Plus]].{{/until}}",
+            body: "Cada abono suma algo al anterior, según la lista del organizador [price_notes.tiers_include].\n\n- **General**: entrada a los ocho escenarios del festival, hidratación gratuita, el Callejón del Postre, renta de lockers, cajeros y asistencia médica. El organizador lo resume como \"más de 150 bandas\", \"35 horas de música\" y \"más de 50 opciones gastronómicas\" [price_notes.tiers_include.General].\n- **General Plus**: lo del General, más baños exclusivos dentro de la zona General [price_notes.tiers_include[General Plus]].\n- **Ascendente**: lo del General con baños exclusivos, más mesas comunes, una barra exclusiva, zonas de descanso y un circuito cerrado hacia el escenario principal [price_notes.tiers_include.Ascendente].\n- **VIP**: lo del Ascendente, más acceso a las zonas VIP, un pit lateral con vista a los escenarios principales, guardarropa y conserjería [price_notes.tiers_include.VIP].\n- **Hospitality**: lo del VIP, más baterías para el celular, bebidas y comida gourmet de cortesía, un lounge y spa [price_notes.tiers_include.Hospitality].\n\n{{until prices}}En el abono de tres días, entre el General y el General Plus hay $785 MXN de diferencia en el precio publicado. En el de dos días, la diferencia es de $335 MXN. En la lista del organizador, lo que cambia entre los dos son los baños [prices.0] [prices.2] [prices.1] [prices.3] [price_notes.tiers_include[General Plus]].{{/until}}",
           },
           {
             id: "por-dia",
-            heading: "¿Hay boletos por día o abonos de dos días?",
-            body: "Al 8 de diciembre de 2026, la página de boletos del organizador solo listaba abonos de tres días, y su versión en inglés decía lo mismo [prices.0.label] [sources.s2] [sources.s17]. Ninguna de las dos ofrecía un boleto para un solo día ni un abono de dos días [not_found.5]. Durante los días del festival también puede haber venta, sujeta a disponibilidad, según el organizador [seller_notes.day_of_sale].",
+            heading: "¿Hay abonos de 2\u00a0días{{until prices}} o boletos por día{{/until}}?",
+            body: "{{until prices}}Al 11 de diciembre de 2026 había abonos de dos días, pero no boletos de un solo día para 2027 [prices.1] [prices.3] [prices.5] [prices.7] [single_day_2027] [sources.s2] [sources.s17]. {{/until}}En diciembre de 2026 el organizador sumó abonos de dos días para General, General Plus, Ascendente y VIP [two_day_added] [passes.1] [passes.5] [passes.9] [passes.13]. Hospitality se quedó solo con el abono completo de tres días [passes.16] [sources.s17]. Con el abono de dos días tú escoges cuáles: viernes y sábado, sábado y domingo, o viernes y domingo [passes.1] [passes.2] [passes.3]. Cuando seleccionas los días en la página del organizador, el botón te lleva a la compra de esa combinación en Ticketmaster México, mientras haya abonos para esos días [passes.1] [passes.2] [passes.3] [passes.8] [passes.12] [sellers.0]. En la página del organizador, cada abono de dos días muestra la misma lista de beneficios que el abono de tres días de su tipo [price_notes.tiers_include] [price_notes.tiers_include_readOn]. {{until prices}}El 11 de diciembre, todos los abonos de dos días estaban a la venta [passes.1] [passes.2] [passes.3] [passes.5] [passes.6] [passes.7] [passes.9] [passes.10] [passes.11] [passes.13] [passes.14] [passes.15].{{/until}} Durante los días del festival también puede haber venta, sujeta a disponibilidad, según el organizador [seller_notes.day_of_sale].",
           },
           {
             id: "quien-vende",
             heading: "Quién vende y a quién acudir",
-            body: "El organizador manda a comprar a Ticketmaster México y no nombra ninguna plataforma oficial de reventa [sellers.0] [seller_notes.official_resale]. Si tienes un problema con tu compra, acude al Centro de ayuda de Ticketmaster [sellers.0.note] [sources.s8]. Los boletos no se reimprimen. Si pierdes el tuyo, el organizador te manda al Centro de Atención a Clientes de Ticketmaster [on_site.lost_ticket]. Solo hay taquilla física en ocasiones especiales antes del festival, y el organizador la anuncia en sus redes [seller_notes.box_office].\n\nAntes de pagar, ten en cuenta dos reglas de la guía del organizador. Cada menor necesita su propio boleto, sin importar la edad, y los menores de 15 años entran con un adulto que también tenga boleto [age.rules.0] [age.rules.1]. Y no hay reingreso: un boleto escaneado no vuelve a entrar [on_site.reentry].\n\nEnlaces: [Boletos en el sitio oficial](/go/pal-norte-tickets/) · [Abono General en Ticketmaster](/go/pal-norte-ticketmaster-general/) · [Abono General Plus en Ticketmaster](/go/pal-norte-ticketmaster-general-plus/) · [Abono Hospitality en Ticketmaster](/go/pal-norte-ticketmaster-hospitality/) · [Centro de ayuda de Ticketmaster](/go/pal-norte-ticketmaster/).",
+            body: "El organizador manda a comprar a Ticketmaster México y no nombra ninguna plataforma oficial de reventa [sellers.0] [seller_notes.official_resale]. Si tienes un problema con tu compra, acude al Centro de ayuda de Ticketmaster [sellers.0.note] [sources.s8]. Los boletos no se reimprimen. Si pierdes el tuyo, el organizador te manda al Centro de Atención a Clientes de Ticketmaster [on_site.lost_ticket]. Solo hay taquilla física en ocasiones especiales antes del festival, y el organizador la anuncia en sus redes [seller_notes.box_office].\n\nAntes de pagar, ten en cuenta dos reglas de la guía del organizador. Cada menor necesita su propio boleto, sin importar la edad, y los menores de 15 años entran con un adulto que también tenga boleto [age.rules.0] [age.rules.1]. Y no hay reingreso: un boleto escaneado no vuelve a entrar [on_site.reentry].\n\nEnlaces: [Boletos en el sitio oficial](/go/pal-norte-tickets/) · [Abono General de 3 días en Ticketmaster](/go/pal-norte-ticketmaster-general/) · [Abono General Plus de 3 días en Ticketmaster](/go/pal-norte-ticketmaster-general-plus/) · [Abono Hospitality en Ticketmaster](/go/pal-norte-ticketmaster-hospitality/) · [Centro de ayuda de Ticketmaster](/go/pal-norte-ticketmaster/).",
           },
         ],
         faqHeading: "Preguntas frecuentes",
         faq: [
           {
             q: "¿Cuánto cuesta el Pa'l Norte 2027?",
-            a: "{{until prices}}El 8 de diciembre de 2026, la página de boletos del organizador daba estos precios de Ticketmaster México por el abono de tres días, más cargos por servicio: General $5,590 MXN, General Plus $6,375 MXN y Hospitality $26,165 MXN. Ascendente y VIP estaban agotados [prices.0] [prices.1] [prices.4] [prices.2] [prices.3] [sources.s2].{{/until}}",
+            a: "{{until prices}}El 11 de diciembre de 2026, la página de boletos del organizador daba estos precios de Ticketmaster México, más cargos por servicio. El abono de tres días costaba $5,590 MXN en General, $6,375 MXN en General Plus y $26,165 MXN en Hospitality. El de dos días costaba $4,110 MXN en General, $4,445 MXN en General Plus, $7,080 MXN en Ascendente y $9,490 MXN en VIP. El abono de tres días de Ascendente y VIP estaba agotado [prices.0] [prices.2] [prices.8] [prices.1] [prices.3] [prices.5] [prices.7] [prices.4] [prices.6] [sources.s2].{{/until}}",
           },
           {
             q: "¿Cuándo salen a la venta los boletos del Pa'l Norte 2027?",
-            a: "{{until prices}}Ya están a la venta. El 8 de diciembre de 2026 la página del organizador mostraba tres abonos disponibles en Ticketmaster México [prices.0] [prices.1] [prices.4] [sources.s2]. Según Crónica, la primera fase fue una preventa, la del abono tempranero, que se vendió sin cartel y ya estaba agotada el 24 de noviembre de 2026 [price_notes.early_phase] [sources.s14].{{/until}}",
+            a: "{{until prices}}Ya están a la venta. El 11 de diciembre de 2026, según la página del organizador, en Ticketmaster México seguían a la venta los abonos de tres días de General, General Plus y Hospitality, y los de dos días de General, General Plus, Ascendente y VIP [prices.0] [prices.2] [prices.8] [prices.1] [prices.3] [prices.5] [prices.7] [sources.s2]. Los de tres días de Ascendente y VIP estaban agotados [prices.4] [prices.6]. Según Crónica, la primera fase fue una preventa, la del abono tempranero, que se vendió sin cartel y ya estaba agotada el 24 de noviembre de 2026 [price_notes.early_phase] [sources.s14].{{/until}}",
           },
           {
             q: "¿Dónde comprar boletos para el Pa'l Norte?",
             a: "En Ticketmaster México, que es a donde manda la página de boletos del organizador. Para dudas de tu compra está el Centro de ayuda de Ticketmaster [sellers.0] [sources.s2] [sources.s8].",
           },
           {
-            q: "¿Hay abono de dos días para el Pa'l Norte 2027?",
-            a: "Al 8 de diciembre de 2026 no aparecía en la página de boletos del organizador, ni en español ni en inglés. Todos los abonos listados eran de tres días [prices.0.label] [not_found.5] [sources.s2] [sources.s17].",
+            q: "¿Hay abonos de 2 días para el Pa'l Norte 2027?",
+            a: "Sí, desde diciembre de 2026. El organizador los sumó para General, General Plus, Ascendente y VIP, y puedes escoger viernes y sábado, sábado y domingo, o viernes y domingo. Hospitality se quedó solo con el abono de tres días. Lo dice la página de boletos del organizador, en español y en inglés [two_day_added] [passes.1] [passes.2] [passes.3] [passes.5] [passes.9] [passes.13] [passes.16] [sources.s2] [sources.s17]. {{until prices}}Al 11 de diciembre de 2026 no había boletos de un solo día para 2027 [single_day_2027].{{/until}}",
           },
           {
             q: "¿Qué incluye el abono General Plus?",
@@ -1083,12 +1469,12 @@ export const guides: Guide[] = [
           },
         ],
         sourcesHeading: "Fuentes",
-        sources: "Tecate Pa'l Norte, Boletos y su versión en inglés (Tickets), Guía TPN27, consultadas el 8 de diciembre de 2026 [sources.s2] [sources.s17] [sources.s4]. Ticketmaster México, Centro de ayuda [sources.s8]. Crónica, 24 de noviembre de 2026, para la preventa del abono tempranero [sources.s14].",
+        sources: "Tecate Pa'l Norte, Boletos y su versión en inglés (Tickets), consultadas el 11 de diciembre de 2026 [sources.s2] [sources.s17]. Guía TPN27, consultada el 8 de diciembre de 2026 [sources.s4]. Ticketmaster México, Centro de ayuda [sources.s8]. Crónica, 24 de noviembre de 2026, para la preventa del abono tempranero [sources.s14].",
       },
       {
         slug: "pal-norte/lineup",
         createdAt: "2026-12-08T11:00:00+04:00",
-        updatedAt: "2026-12-08T11:00:00+04:00",
+        updatedAt: "2026-12-11T09:49:00+04:00",
         kind: "lineup",
         label: "Cartel",
         crumb: "Cartel",
@@ -1146,7 +1532,7 @@ export const guides: Guide[] = [
           {
             id: "para-ver",
             heading: "Para ver a tus artistas",
-            body: "Al 8 de diciembre de 2026, todos los abonos que listaba el organizador eran de tres días. Cualquiera de ellos daba entrada el viernes, el sábado y el domingo [prices.0.label] [sources.s2] [sources.s17]. Qué incluye cada uno{{until prices}} y cuánto costaba el 8 de diciembre{{/until}} está en la página de boletos. → /pal-norte/boletos/ Las estaciones de Metro Y Griega y Parque Fundidora quedan a un costado del parque [transport.1.clause_sources.beside_the_park]. En la guía principal encuentras cómo llegar desde el aeropuerto o en transporte por aplicación y qué puedes meter. → /pal-norte/\n\nEnlaces: [Cartel en el sitio oficial](/go/pal-norte-lineup/) · [Sitio oficial de Tecate Pa'l Norte](/go/pal-norte-official/).",
+            body: "El abono de tres días da entrada el viernes, el sábado y el domingo [passes.0] [passes.4] [passes.16] [sources.s17]. Desde diciembre de 2026 el organizador también vende abonos de dos días, y tú escoges cuáles: viernes y sábado, sábado y domingo, o viernes y domingo [two_day_added] [passes.1] [passes.2] [passes.3] [sources.s2]. Lo que incluye cada abono{{until prices}} y cuánto costaba el 11 de diciembre{{/until}} está en la página de boletos. → /pal-norte/boletos/ Las estaciones de Metro Y Griega y Parque Fundidora quedan a un costado del parque [transport.1.clause_sources.beside_the_park]. En la guía principal encuentras cómo llegar desde el aeropuerto o en transporte por aplicación y qué puedes meter. → /pal-norte/\n\nEnlaces: [Cartel en el sitio oficial](/go/pal-norte-lineup/) · [Sitio oficial de Tecate Pa'l Norte](/go/pal-norte-official/).",
           },
         ],
         faqHeading: "Preguntas frecuentes",
@@ -1173,7 +1559,7 @@ export const guides: Guide[] = [
           },
         ],
         sourcesHeading: "Fuentes",
-        sources: "Tecate Pa'l Norte, Lineup, portada y Guía TPN27, consultadas el 8 de diciembre de 2026 [sources.s3] [sources.s1] [sources.s4]. Sitio oficial archivado en Internet Archive, 2 de marzo de 2026, para la edición de 2026 [sources.s9]. Crónica, 24 de noviembre de 2026, para la fecha en que salió el cartel [sources.s14].",
+        sources: "Tecate Pa'l Norte, Lineup, portada y Guía TPN27, consultadas el 8 de diciembre de 2026 [sources.s3] [sources.s1] [sources.s4]. Sitio oficial archivado en Internet Archive, 2 de marzo de 2026, para la edición de 2026 [sources.s9]. Crónica, 24 de noviembre de 2026, para la fecha en que salió el cartel [sources.s14]. Tecate Pa'l Norte, Boletos y su versión en inglés (Tickets), consultadas el 11 de diciembre de 2026, para los abonos [sources.s2] [sources.s17].",
       },
     ],
   },
