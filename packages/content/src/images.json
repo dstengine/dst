@@ -39968,6 +39968,38 @@
         ]
       ]
     },
+    "/covers/christmas-kadance-yerevan-opera-small-hall-2026.jpg": {
+      "width": 1024,
+      "height": 1024,
+      "avif": [
+        [
+          480,
+          "/covers/christmas-kadance-yerevan-opera-small-hall-2026-480.avif"
+        ],
+        [
+          768,
+          "/covers/christmas-kadance-yerevan-opera-small-hall-2026-768.avif"
+        ],
+        [
+          1024,
+          "/covers/christmas-kadance-yerevan-opera-small-hall-2026-1024.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "/covers/christmas-kadance-yerevan-opera-small-hall-2026-480.webp"
+        ],
+        [
+          768,
+          "/covers/christmas-kadance-yerevan-opera-small-hall-2026-768.webp"
+        ],
+        [
+          1024,
+          "/covers/christmas-kadance-yerevan-opera-small-hall-2026-1024.webp"
+        ]
+      ]
+    },
     "/covers/ciao-ghaplanyan-theatre-yerevan-2026.jpg": {
       "width": 1024,
       "height": 1024,
@@ -40901,6 +40933,38 @@
         [
           1024,
           "/covers/gift-for-santa-claus-bohem-theatre-yerevan-2026-1024.webp"
+        ]
+      ]
+    },
+    "/covers/gohar-gasparyan-tribute-concert-yerevan-opera-2026.jpg": {
+      "width": 1024,
+      "height": 1024,
+      "avif": [
+        [
+          480,
+          "/covers/gohar-gasparyan-tribute-concert-yerevan-opera-2026-480.avif"
+        ],
+        [
+          768,
+          "/covers/gohar-gasparyan-tribute-concert-yerevan-opera-2026-768.avif"
+        ],
+        [
+          1024,
+          "/covers/gohar-gasparyan-tribute-concert-yerevan-opera-2026-1024.avif"
+        ]
+      ],
+      "webp": [
+        [
+          480,
+          "/covers/gohar-gasparyan-tribute-concert-yerevan-opera-2026-480.webp"
+        ],
+        [
+          768,
+          "/covers/gohar-gasparyan-tribute-concert-yerevan-opera-2026-768.webp"
+        ],
+        [
+          1024,
+          "/covers/gohar-gasparyan-tribute-concert-yerevan-opera-2026-1024.webp"
         ]
       ]
     },
