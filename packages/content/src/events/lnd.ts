@@ -344,7 +344,7 @@ export const items: EventItem[] = [
   {
     slug: "halloween-hampton-court-palace-2026",
     createdAt: "2026-09-08T22:51:25+04:00",
-    updatedAt: "2026-12-08T01:35:00+00:00",
+    updatedAt: "2026-12-12T01:30:00+00:00",
     site: "lnd",
     image: "/covers/halloween-hampton-court-palace-2026.jpg",
     imageAlt: "A dark blue crenellated roofline with three towers of different heights rising from it, the tallest carrying a small red flag",
@@ -436,6 +436,12 @@ export const items: EventItem[] = [
     // Same half-term week: the three pages a reader choosing a day out
     // that week is deciding between.
     related: [
+      {
+        href: "/events/santa-paws-capel-manor-gardens-2026/",
+        eyebrow: "Enfield, 19 December",
+        title: "Santa Paws at Capel Manor Gardens",
+        text: "A Christmas grotto for dogs: a gift and treat bag from Santa Paws, £8 a dog plus garden entry.",
+      },
       {
         href: "/events/snowdrop-sale-myddelton-house-gardens-2027/",
         eyebrow: "Enfield, 30 January",
@@ -3499,7 +3505,7 @@ export const items: EventItem[] = [
   {
     slug: "father-christmas-morden-hall-park-2026",
     createdAt: "2026-11-03T01:35:00+00:00",
-    updatedAt: "2026-11-17T15:18:00+00:00",
+    updatedAt: "2026-12-12T01:30:00+00:00",
     site: "lnd",
     image: "/covers/father-christmas-morden-hall-park-2026.jpg",
     imageAlt: "A cut-paper wooden grotto hut with a lit window in a snowy park, a red sleigh and a small mill wheel beside a dark river, bare white trees behind",
@@ -3587,6 +3593,12 @@ export const items: EventItem[] = [
       },
     ],
     related: [
+      {
+        href: "/events/santa-paws-capel-manor-gardens-2026/",
+        eyebrow: "Enfield, 19 December",
+        title: "Santa Paws at Capel Manor Gardens",
+        text: "A Christmas grotto for dogs: a gift and treat bag from Santa Paws, £8 a dog plus garden entry.",
+      },
       {
         href: "/events/winter-at-the-wetlands-walthamstow-2026/",
         eyebrow: "Walthamstow, December",
@@ -4657,7 +4669,7 @@ export const items: EventItem[] = [
   {
     slug: "winter-at-the-wetlands-walthamstow-2026",
     createdAt: "2026-11-17T01:40:00+00:00",
-    updatedAt: "2026-12-08T01:35:00+00:00",
+    updatedAt: "2026-12-12T01:30:00+00:00",
     site: "lnd",
     image: "/covers/winter-at-the-wetlands-walthamstow-2026.jpg",
     imageAlt: "A cut-paper winter reservoir at night: a small brick house with a chimney on the far bank under a pale full moon, an orange heron by bare birches and a red sleigh on the near shore",
@@ -4746,6 +4758,12 @@ export const items: EventItem[] = [
     ],
     related: [
       {
+        href: "/events/santa-paws-capel-manor-gardens-2026/",
+        eyebrow: "Enfield, 19 December",
+        title: "Santa Paws at Capel Manor Gardens",
+        text: "A Christmas grotto for dogs: a gift and treat bag from Santa Paws, £8 a dog plus garden entry.",
+      },
+      {
         href: "/events/snowdrop-sale-myddelton-house-gardens-2027/",
         eyebrow: "Enfield, 30 January",
         title: "Snowdrop Sale at Myddelton House",
@@ -4776,7 +4794,7 @@ export const items: EventItem[] = [
   {
     slug: "snowdrop-sale-myddelton-house-gardens-2027",
     createdAt: "2026-12-08T01:35:00+00:00",
-    updatedAt: "2026-12-08T01:35:00+00:00",
+    updatedAt: "2026-12-12T01:30:00+00:00",
     site: "lnd",
     image: "/covers/snowdrop-sale-myddelton-house-gardens-2027.jpg",
     imageAlt: "A cut-paper winter meadow on a navy ground, drifts of white snowdrops with a few red and purple flowers, bare white birches either side of a plain pale Georgian house behind a picket fence",
@@ -4847,6 +4865,12 @@ export const items: EventItem[] = [
     ],
     related: [
       {
+        href: "/events/santa-paws-capel-manor-gardens-2026/",
+        eyebrow: "Enfield, 19 December",
+        title: "Santa Paws at Capel Manor Gardens",
+        text: "A Christmas grotto for dogs: a gift and treat bag from Santa Paws, £8 a dog plus garden entry.",
+      },
+      {
         href: "/events/wassail-day-dulwich-village-orchard-2027/",
         eyebrow: "Dulwich, 9 January",
         title: "Wassail Day at Dulwich Village Orchard",
@@ -4867,5 +4891,110 @@ export const items: EventItem[] = [
     ],
     expertise:
       "The serious galanthophile arrives at opening time, for the rarest varieties are always the first to go, and one should come with a bag, a little cash and a firm idea of how many bulbs one's border can honestly take. The rest of us may go more slowly: a turn round the Alpine Meadow to see Bowles's own snowdrops in the grass, then the tea room before the light goes at four. Do look at the park's page in the week before, since the hours of the sale itself are still to be announced.",
+  },
+  {
+    slug: "santa-paws-capel-manor-gardens-2026",
+    createdAt: "2026-12-12T01:30:00+00:00",
+    updatedAt: "2026-12-12T01:30:00+00:00",
+    site: "lnd",
+    image: "/covers/santa-paws-capel-manor-gardens-2026.jpg",
+    imageAlt: "A cut-paper winter garden on a navy ground: a small red-brick house with a holly wreath on its door, white birches and blue-green hedges either side, and a pale dog in a red scarf sitting on the path beside a wrapped parcel and a bone",
+    imageKind: "generated",
+    imageWidth: 1024,
+    imageHeight: 1024,
+    title: "Santa Paws at Capel Manor Gardens 2026: a Christmas grotto for dogs in Enfield",
+    cardTitle: "Santa Paws at Capel Manor Gardens",
+    titleSeo: "Santa Paws at Capel Manor Gardens, London: December 2026",
+    summary:
+      "Santa Paws at Capel Manor Gardens, Enfield, north London: Saturday 19 December 2026, 10am to 4pm. Each dog's visit to the Manor House grotto is £8, on top of garden admission (£10 an adult, £6 a child, £30 a family), and every ticket must be booked in advance.",
+    start: "2026-12-19",
+    startTime: "10:00",
+    endTime: "16:00",
+    utcOffset: "+00:00",
+    venue: "Capel Manor Gardens, Bullsmoor Lane, Enfield, EN1 4RQ",
+    city: "London",
+    country: "United Kingdom",
+    geo: { name: "Capel Manor Gardens", lat: 51.680121, lng: -0.055343 },
+    organizer: "Capel Manor Gardens",
+    category: "Christmas",
+    tags: ["grotto", "dogs"],
+    tickets: { priceFrom: 6, currency: "GBP" },
+    ticket: {
+      url: "https://www.capelmanorgardens.co.uk/event/santa-paws-at-capel-manor-gardens-2/",
+      label: "Book Santa Paws",
+    },
+    source: {
+      name: "Capel Manor Gardens",
+      url: "https://www.capelmanorgardens.co.uk/event/santa-paws-at-capel-manor-gardens-2/",
+      verifiedOn: "2026-12-12",
+    },
+    body: [
+      "<strong>Santa Paws</strong> is the Christmas day for dogs at <strong>Capel Manor Gardens</strong> in Enfield, the 30-acre gardens on the northern edge of London beside junction 25 of the M25. In 2026 it is a single day, <strong>Saturday 19 December</strong>, from <strong>10am to 4pm</strong>. The dogs are the guests of honour: each one meets Santa Paws in the gardens' own grotto in the <strong>Manor House</strong> and goes home with a Christmas present and a bag of treats.",
+      "## Tickets and prices",
+      "Every ticket must be <strong>booked in advance</strong> through the gardens' website, and online bookings carry a fee on top. The Santa Paws visit costs <strong>£8 per dog</strong> and cannot be bought on its own: each party also pays garden admission, which on the day is <strong>£10 for an adult</strong> (16 and over), <strong>£9 for a concession</strong> (60 and over, and students), <strong>£6 for a child</strong> aged 2 to 15 and <strong>£30 for a family</strong> of two adults and up to three children. Under-twos come free, and Friends of Capel Manor are covered by their membership.",
+      "## The day itself",
+      "Beyond the grotto there are dog-themed stalls and festive food stalls, a <strong>dog agility course</strong> and places for photographs, with Santa Paws and around the gardens. Among the stallholders the gardens have named are a raw dog food maker, a guide to dog-friendly holidays, an artist who paints greyhounds and sighthounds, and <strong>Whittingham Kennels</strong>, which rehomes retired racing greyhounds and rescue lurchers.",
+      "The rules are short. Dogs stay <strong>on a lead at all times</strong>, owners clean up after them, and dogs are <strong>not allowed in the mini zoo</strong>. The rest of the gardens are open to them, so the visit doubles as a winter walk through some forty themed gardens.",
+      "## Times, and the last admission",
+      "The gardens' two pages differ on the latest arrival. The event page gives last admission at <strong>3.30pm</strong>; the opening-times page lists Santa Paws with last admission at <strong>2pm</strong>. Until the gardens settle it, plan to be through the gate by 2pm. In winter the gardens are normally shut at weekends, so this Saturday, like the Christmas weekend of 12 and 13 December, is a special opening. From <strong>Thursday 24 December to Monday 4 January</strong> they are closed.",
+      "## Getting there",
+      "Capel Manor Gardens are on <strong>Bullsmoor Lane, Enfield, EN1 4RQ</strong>, in the London Borough of Enfield. Parking on site is <strong>free</strong>, and the gardens sit <strong>outside the Ultra Low Emission Zone</strong>. By train, Turkey Street station is about a fifteen-minute walk; buses 217 and 317 stop at the gardens.",
+      "## Other Christmas days out in London",
+      "Less than a mile away, Lee Valley's <a href=\"/events/snowdrop-sale-myddelton-house-gardens-2027/\" title=\"Myddelton House Snowdrop Sale, London: January 2027\">Snowdrop Sale at Myddelton House</a> opens the new year on 30 January. For the children rather than the dog there is <a href=\"/events/father-christmas-morden-hall-park-2026/\" title=\"Father Christmas at Morden Hall Park, London: December 2026\">Father Christmas at Morden Hall Park</a> in Merton and <a href=\"/events/winter-at-the-wetlands-walthamstow-2026/\" title=\"Winter at the Wetlands, Walthamstow, London: December 2026\">Winter at the Wetlands</a> in Walthamstow, and in the south-west, until 3 January, <a href=\"/events/winter-palace-hampton-court-2026/\" title=\"Winter Palace at Hampton Court 2026, London: dates, tickets\">Winter Palace</a> at Hampton Court.",
+    ],
+    faq: [
+      {
+        q: "When is Santa Paws at Capel Manor Gardens in 2026?",
+        a: "On Saturday 19 December 2026, from 10am to 4pm, at Capel Manor Gardens in Enfield, north London. The gardens give last admission as 3.30pm on the event page and 2pm on the opening-times page, so arrive by 2pm to be safe.",
+      },
+      {
+        q: "How much does Santa Paws cost?",
+        a: "£8 per dog for the grotto visit, gift and treat bag, plus garden admission: £10 an adult, £9 a concession, £6 a child aged 2 to 15, £30 a family; under-twos free. Online booking fees are extra.",
+      },
+      {
+        q: "Do I need to book, and can I buy the dog's ticket on its own?",
+        a: "Yes, the event must be pre-booked. The Santa Paws experience cannot be bought separately; every party needs garden admission as well.",
+      },
+      {
+        q: "Are dogs allowed everywhere in Capel Manor Gardens?",
+        a: "Everywhere except the mini zoo. Dogs must be on a lead at all times, and owners clean up after them.",
+      },
+      {
+        q: "Where is Capel Manor Gardens, and is there parking?",
+        a: "On Bullsmoor Lane, Enfield, EN1 4RQ, near junction 25 of the M25. Parking is free and the site is outside the ULEZ. Turkey Street station is about 15 minutes' walk; buses 217 and 317 stop there.",
+      },
+      {
+        q: "Is Capel Manor Gardens open over Christmas?",
+        a: "It is closed from Thursday 24 December 2026 to Monday 4 January 2027. In winter it normally opens Monday to Friday only, 10am to 5pm, with special weekend openings for its Christmas events.",
+      },
+    ],
+    related: [
+      {
+        href: "/events/snowdrop-sale-myddelton-house-gardens-2027/",
+        eyebrow: "Enfield, 30 January",
+        title: "Snowdrop Sale at Myddelton House",
+        text: "Lee Valley's annual snowdrop sale in E.A. Bowles's garden, which is free to enter.",
+      },
+      {
+        href: "/events/father-christmas-morden-hall-park-2026/",
+        eyebrow: "Merton, December",
+        title: "Father Christmas at Morden Hall Park",
+        text: "The National Trust's grotto in the Garden Centre, eight December days, £15 a child.",
+      },
+      {
+        href: "/events/winter-at-the-wetlands-walthamstow-2026/",
+        eyebrow: "Walthamstow, December",
+        title: "Winter at the Wetlands",
+        text: "London Wildlife Trust's Christmas show with Santa at Walthamstow Wetlands, nine days from 5 December.",
+      },
+      {
+        href: "/events/winter-palace-hampton-court-2026/",
+        eyebrow: "Hampton Court, until 3 January",
+        title: "Winter Palace at Hampton Court",
+        text: "The Christmas Beast Ball: mythical beasts, puppets and actors in Henry VIII's Apartments and Kitchens.",
+      },
+    ],
+    expertise:
+      "One does rather admire a grotto that knows its audience. Book the morning, while the treat bags are full and the agility course is still a novelty to the competitors, and bring a towel for the car, since a December lawn in Enfield is a muddy thing. Do allow time for the gardens afterwards: they are shut at weekends all winter, so a Saturday walk through them with the dog is a small privilege in itself. And mind the mini zoo, which is the one door the guest of honour may not go through.",
   },
 ];
